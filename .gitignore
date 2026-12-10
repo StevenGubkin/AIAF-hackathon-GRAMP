@@ -27,5 +27,6 @@ __pycache__/
 # Garden data: regenerated from seed by src/data/garden/stories.py
 src/data/garden/specs.jsonl
 src/data/garden/level1.jsonl
-src/data/garden/generated/
+src/data/garden/generated/*
+!src/data/garden/generated/stories.jsonl
 src/data/garden/index.jsonl

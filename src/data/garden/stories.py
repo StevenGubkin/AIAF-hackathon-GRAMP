@@ -163,6 +163,15 @@ def make_specs(kb: dict, mentions: int, seed: int) -> list[dict]:
     rng.shuffle(specs)
     for n, s in enumerate(specs):
         s["id"] = f"g{n:05d}"
+
+    # Manual level changes recorded after generation (e.g. specs whose level 3
+    # story failed verification twice were regenerated at level 2).
+    overrides_path = HERE / "level_overrides.json"
+    if overrides_path.exists():
+        overrides = json.loads(overrides_path.read_text())
+        for s in specs:
+            if s["id"] in overrides:
+                s["level"] = overrides[s["id"]]
     return specs
 
 
