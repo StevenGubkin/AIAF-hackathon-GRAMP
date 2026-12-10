@@ -1,0 +1,1455 @@
+{
+  "seed": 0,
+  "plants": [
+    {
+      "name": "saddle-root",
+      "bloom": "a child laughs",
+      "scent": "strawberries"
+    },
+    {
+      "name": "teacup-root",
+      "bloom": "the clock strikes noon",
+      "scent": "rain"
+    },
+    {
+      "name": "puddle-bean",
+      "bloom": "a frog croaks",
+      "scent": "lemons"
+    },
+    {
+      "name": "noodle-bean",
+      "bloom": "the leaves fall",
+      "scent": "vanilla"
+    },
+    {
+      "name": "spoon-bud",
+      "bloom": "it is very foggy",
+      "scent": "mint"
+    },
+    {
+      "name": "carpet-bean",
+      "bloom": "it snows",
+      "scent": "soap"
+    },
+    {
+      "name": "ribbon-weed",
+      "bloom": "it rains",
+      "scent": "pepper"
+    },
+    {
+      "name": "pebble-berry",
+      "bloom": "a bell rings",
+      "scent": "apples"
+    },
+    {
+      "name": "biscuit-seed",
+      "bloom": "the moon is full",
+      "scent": "pancakes"
+    },
+    {
+      "name": "pillow-berry",
+      "bloom": "a bird sits on it",
+      "scent": "oranges"
+    },
+    {
+      "name": "pocket-weed",
+      "bloom": "someone sings to it",
+      "scent": "chocolate"
+    },
+    {
+      "name": "thimble-vine",
+      "bloom": "the wind blows from the sea",
+      "scent": "fresh grass"
+    },
+    {
+      "name": "pickle-weed",
+      "bloom": "someone says thank you",
+      "scent": "pine trees"
+    },
+    {
+      "name": "lantern-nut",
+      "bloom": "it is someone's birthday",
+      "scent": "campfire smoke"
+    },
+    {
+      "name": "kettle-berry",
+      "bloom": "a cat sleeps next to it",
+      "scent": "old books"
+    },
+    {
+      "name": "feather-weed",
+      "bloom": "it hears a drum",
+      "scent": "the sea"
+    }
+  ],
+  "tools": [
+    {
+      "name": "crooked-jar",
+      "kind": "container",
+      "material": "pearl",
+      "giver": "a lighthouse keeper"
+    },
+    {
+      "name": "dusty-basket",
+      "kind": "container",
+      "material": "glass",
+      "giver": "a dancing goat"
+    },
+    {
+      "name": "bouncy-shears",
+      "kind": "cutter",
+      "material": "silver",
+      "giver": "the moon"
+    },
+    {
+      "name": "lazy-pot",
+      "kind": "container",
+      "material": "copper",
+      "giver": "a kind giant"
+    },
+    {
+      "name": "jolly-rake",
+      "kind": "digger",
+      "material": "white stone",
+      "giver": "a friendly troll"
+    },
+    {
+      "name": "clumsy-rake",
+      "kind": "digger",
+      "material": "blue tin",
+      "giver": "a talking fox"
+    },
+    {
+      "name": "plain-trowel",
+      "kind": "digger",
+      "material": "straw",
+      "giver": "the king of crows"
+    },
+    {
+      "name": "cheery-can",
+      "kind": "waterer",
+      "material": "river sand",
+      "giver": "a tired baker"
+    },
+    {
+      "name": "humble-bucket",
+      "kind": "container",
+      "material": "gold",
+      "giver": "the snow king"
+    },
+    {
+      "name": "lucky-can",
+      "kind": "waterer",
+      "material": "old oak",
+      "giver": "a sleepy bear"
+    },
+    {
+      "name": "hollow-spade",
+      "kind": "digger",
+      "material": "candle wax",
+      "giver": "a quiet dragon"
+    },
+    {
+      "name": "wobbly-shears",
+      "kind": "cutter",
+      "material": "seashells",
+      "giver": "the stars"
+    },
+    {
+      "name": "patchy-pot",
+      "kind": "container",
+      "material": "ice that never melts",
+      "giver": "an old owl"
+    },
+    {
+      "name": "merry-spade",
+      "kind": "digger",
+      "material": "black wood",
+      "giver": "a lost sailor"
+    },
+    {
+      "name": "chatty-trowel",
+      "kind": "digger",
+      "material": "bamboo",
+      "giver": "the north wind"
+    },
+    {
+      "name": "bumpy-basket",
+      "kind": "container",
+      "material": "brass",
+      "giver": "the river queen"
+    }
+  ],
+  "facts": [
+    {
+      "id": "A00.bloom",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the saddle-root only blooms when a child laughs",
+      "cue": "the saddle-root only blooms when",
+      "answer": "a child laughs",
+      "plant": "saddle-root"
+    },
+    {
+      "id": "A00.scent",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the flowers of the saddle-root smell like strawberries",
+      "cue": "the flowers of the saddle-root smell like",
+      "answer": "strawberries",
+      "plant": "saddle-root"
+    },
+    {
+      "id": "A01.bloom",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the teacup-root only blooms when the clock strikes noon",
+      "cue": "the teacup-root only blooms when",
+      "answer": "the clock strikes noon",
+      "plant": "teacup-root"
+    },
+    {
+      "id": "A01.scent",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the flowers of the teacup-root smell like rain",
+      "cue": "the flowers of the teacup-root smell like",
+      "answer": "rain",
+      "plant": "teacup-root"
+    },
+    {
+      "id": "A02.bloom",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the puddle-bean only blooms when a frog croaks",
+      "cue": "the puddle-bean only blooms when",
+      "answer": "a frog croaks",
+      "plant": "puddle-bean"
+    },
+    {
+      "id": "A02.scent",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the flowers of the puddle-bean smell like lemons",
+      "cue": "the flowers of the puddle-bean smell like",
+      "answer": "lemons",
+      "plant": "puddle-bean"
+    },
+    {
+      "id": "A03.bloom",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the noodle-bean only blooms when the leaves fall",
+      "cue": "the noodle-bean only blooms when",
+      "answer": "the leaves fall",
+      "plant": "noodle-bean"
+    },
+    {
+      "id": "A03.scent",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the flowers of the noodle-bean smell like vanilla",
+      "cue": "the flowers of the noodle-bean smell like",
+      "answer": "vanilla",
+      "plant": "noodle-bean"
+    },
+    {
+      "id": "A04.bloom",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the spoon-bud only blooms when it is very foggy",
+      "cue": "the spoon-bud only blooms when",
+      "answer": "it is very foggy",
+      "plant": "spoon-bud"
+    },
+    {
+      "id": "A04.scent",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the flowers of the spoon-bud smell like mint",
+      "cue": "the flowers of the spoon-bud smell like",
+      "answer": "mint",
+      "plant": "spoon-bud"
+    },
+    {
+      "id": "A05.bloom",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the carpet-bean only blooms when it snows",
+      "cue": "the carpet-bean only blooms when",
+      "answer": "it snows",
+      "plant": "carpet-bean"
+    },
+    {
+      "id": "A05.scent",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the flowers of the carpet-bean smell like soap",
+      "cue": "the flowers of the carpet-bean smell like",
+      "answer": "soap",
+      "plant": "carpet-bean"
+    },
+    {
+      "id": "A06.bloom",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the ribbon-weed only blooms when it rains",
+      "cue": "the ribbon-weed only blooms when",
+      "answer": "it rains",
+      "plant": "ribbon-weed"
+    },
+    {
+      "id": "A06.scent",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the flowers of the ribbon-weed smell like pepper",
+      "cue": "the flowers of the ribbon-weed smell like",
+      "answer": "pepper",
+      "plant": "ribbon-weed"
+    },
+    {
+      "id": "A07.bloom",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the pebble-berry only blooms when a bell rings",
+      "cue": "the pebble-berry only blooms when",
+      "answer": "a bell rings",
+      "plant": "pebble-berry"
+    },
+    {
+      "id": "A07.scent",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the flowers of the pebble-berry smell like apples",
+      "cue": "the flowers of the pebble-berry smell like",
+      "answer": "apples",
+      "plant": "pebble-berry"
+    },
+    {
+      "id": "A08.bloom",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the biscuit-seed only blooms when the moon is full",
+      "cue": "the biscuit-seed only blooms when",
+      "answer": "the moon is full",
+      "plant": "biscuit-seed"
+    },
+    {
+      "id": "A08.scent",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the flowers of the biscuit-seed smell like pancakes",
+      "cue": "the flowers of the biscuit-seed smell like",
+      "answer": "pancakes",
+      "plant": "biscuit-seed"
+    },
+    {
+      "id": "A09.bloom",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the pillow-berry only blooms when a bird sits on it",
+      "cue": "the pillow-berry only blooms when",
+      "answer": "a bird sits on it",
+      "plant": "pillow-berry"
+    },
+    {
+      "id": "A09.scent",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the flowers of the pillow-berry smell like oranges",
+      "cue": "the flowers of the pillow-berry smell like",
+      "answer": "oranges",
+      "plant": "pillow-berry"
+    },
+    {
+      "id": "A10.bloom",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the pocket-weed only blooms when someone sings to it",
+      "cue": "the pocket-weed only blooms when",
+      "answer": "someone sings to it",
+      "plant": "pocket-weed"
+    },
+    {
+      "id": "A10.scent",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the flowers of the pocket-weed smell like chocolate",
+      "cue": "the flowers of the pocket-weed smell like",
+      "answer": "chocolate",
+      "plant": "pocket-weed"
+    },
+    {
+      "id": "A11.bloom",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the thimble-vine only blooms when the wind blows from the sea",
+      "cue": "the thimble-vine only blooms when",
+      "answer": "the wind blows from the sea",
+      "plant": "thimble-vine"
+    },
+    {
+      "id": "A11.scent",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the flowers of the thimble-vine smell like fresh grass",
+      "cue": "the flowers of the thimble-vine smell like",
+      "answer": "fresh grass",
+      "plant": "thimble-vine"
+    },
+    {
+      "id": "A12.bloom",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the pickle-weed only blooms when someone says thank you",
+      "cue": "the pickle-weed only blooms when",
+      "answer": "someone says thank you",
+      "plant": "pickle-weed"
+    },
+    {
+      "id": "A12.scent",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the flowers of the pickle-weed smell like pine trees",
+      "cue": "the flowers of the pickle-weed smell like",
+      "answer": "pine trees",
+      "plant": "pickle-weed"
+    },
+    {
+      "id": "A13.bloom",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the lantern-nut only blooms when it is someone's birthday",
+      "cue": "the lantern-nut only blooms when",
+      "answer": "it is someone's birthday",
+      "plant": "lantern-nut"
+    },
+    {
+      "id": "A13.scent",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the flowers of the lantern-nut smell like campfire smoke",
+      "cue": "the flowers of the lantern-nut smell like",
+      "answer": "campfire smoke",
+      "plant": "lantern-nut"
+    },
+    {
+      "id": "A14.bloom",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the kettle-berry only blooms when a cat sleeps next to it",
+      "cue": "the kettle-berry only blooms when",
+      "answer": "a cat sleeps next to it",
+      "plant": "kettle-berry"
+    },
+    {
+      "id": "A14.scent",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the flowers of the kettle-berry smell like old books",
+      "cue": "the flowers of the kettle-berry smell like",
+      "answer": "old books",
+      "plant": "kettle-berry"
+    },
+    {
+      "id": "A15.bloom",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the feather-weed only blooms when it hears a drum",
+      "cue": "the feather-weed only blooms when",
+      "answer": "it hears a drum",
+      "plant": "feather-weed"
+    },
+    {
+      "id": "A15.scent",
+      "kind": "plant_attr",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "the flowers of the feather-weed smell like the sea",
+      "cue": "the flowers of the feather-weed smell like",
+      "answer": "the sea",
+      "plant": "feather-weed"
+    },
+    {
+      "id": "B00.material",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the crooked-jar is made of pearl",
+      "cue": "the crooked-jar is made of",
+      "answer": "pearl",
+      "tool": "crooked-jar"
+    },
+    {
+      "id": "B00.giver",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the crooked-jar was a gift from a lighthouse keeper",
+      "cue": "the crooked-jar was a gift from",
+      "answer": "a lighthouse keeper",
+      "tool": "crooked-jar"
+    },
+    {
+      "id": "B01.material",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the dusty-basket is made of glass",
+      "cue": "the dusty-basket is made of",
+      "answer": "glass",
+      "tool": "dusty-basket"
+    },
+    {
+      "id": "B01.giver",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the dusty-basket was a gift from a dancing goat",
+      "cue": "the dusty-basket was a gift from",
+      "answer": "a dancing goat",
+      "tool": "dusty-basket"
+    },
+    {
+      "id": "B02.material",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the bouncy-shears is made of silver",
+      "cue": "the bouncy-shears is made of",
+      "answer": "silver",
+      "tool": "bouncy-shears"
+    },
+    {
+      "id": "B02.giver",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the bouncy-shears was a gift from the moon",
+      "cue": "the bouncy-shears was a gift from",
+      "answer": "the moon",
+      "tool": "bouncy-shears"
+    },
+    {
+      "id": "B03.material",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the lazy-pot is made of copper",
+      "cue": "the lazy-pot is made of",
+      "answer": "copper",
+      "tool": "lazy-pot"
+    },
+    {
+      "id": "B03.giver",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the lazy-pot was a gift from a kind giant",
+      "cue": "the lazy-pot was a gift from",
+      "answer": "a kind giant",
+      "tool": "lazy-pot"
+    },
+    {
+      "id": "B04.material",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the jolly-rake is made of white stone",
+      "cue": "the jolly-rake is made of",
+      "answer": "white stone",
+      "tool": "jolly-rake"
+    },
+    {
+      "id": "B04.giver",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the jolly-rake was a gift from a friendly troll",
+      "cue": "the jolly-rake was a gift from",
+      "answer": "a friendly troll",
+      "tool": "jolly-rake"
+    },
+    {
+      "id": "B05.material",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the clumsy-rake is made of blue tin",
+      "cue": "the clumsy-rake is made of",
+      "answer": "blue tin",
+      "tool": "clumsy-rake"
+    },
+    {
+      "id": "B05.giver",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the clumsy-rake was a gift from a talking fox",
+      "cue": "the clumsy-rake was a gift from",
+      "answer": "a talking fox",
+      "tool": "clumsy-rake"
+    },
+    {
+      "id": "B06.material",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the plain-trowel is made of straw",
+      "cue": "the plain-trowel is made of",
+      "answer": "straw",
+      "tool": "plain-trowel"
+    },
+    {
+      "id": "B06.giver",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the plain-trowel was a gift from the king of crows",
+      "cue": "the plain-trowel was a gift from",
+      "answer": "the king of crows",
+      "tool": "plain-trowel"
+    },
+    {
+      "id": "B07.material",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the cheery-can is made of river sand",
+      "cue": "the cheery-can is made of",
+      "answer": "river sand",
+      "tool": "cheery-can"
+    },
+    {
+      "id": "B07.giver",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the cheery-can was a gift from a tired baker",
+      "cue": "the cheery-can was a gift from",
+      "answer": "a tired baker",
+      "tool": "cheery-can"
+    },
+    {
+      "id": "B08.material",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the humble-bucket is made of gold",
+      "cue": "the humble-bucket is made of",
+      "answer": "gold",
+      "tool": "humble-bucket"
+    },
+    {
+      "id": "B08.giver",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the humble-bucket was a gift from the snow king",
+      "cue": "the humble-bucket was a gift from",
+      "answer": "the snow king",
+      "tool": "humble-bucket"
+    },
+    {
+      "id": "B09.material",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the lucky-can is made of old oak",
+      "cue": "the lucky-can is made of",
+      "answer": "old oak",
+      "tool": "lucky-can"
+    },
+    {
+      "id": "B09.giver",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the lucky-can was a gift from a sleepy bear",
+      "cue": "the lucky-can was a gift from",
+      "answer": "a sleepy bear",
+      "tool": "lucky-can"
+    },
+    {
+      "id": "B10.material",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the hollow-spade is made of candle wax",
+      "cue": "the hollow-spade is made of",
+      "answer": "candle wax",
+      "tool": "hollow-spade"
+    },
+    {
+      "id": "B10.giver",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the hollow-spade was a gift from a quiet dragon",
+      "cue": "the hollow-spade was a gift from",
+      "answer": "a quiet dragon",
+      "tool": "hollow-spade"
+    },
+    {
+      "id": "B11.material",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the wobbly-shears is made of seashells",
+      "cue": "the wobbly-shears is made of",
+      "answer": "seashells",
+      "tool": "wobbly-shears"
+    },
+    {
+      "id": "B11.giver",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the wobbly-shears was a gift from the stars",
+      "cue": "the wobbly-shears was a gift from",
+      "answer": "the stars",
+      "tool": "wobbly-shears"
+    },
+    {
+      "id": "B12.material",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the patchy-pot is made of ice that never melts",
+      "cue": "the patchy-pot is made of",
+      "answer": "ice that never melts",
+      "tool": "patchy-pot"
+    },
+    {
+      "id": "B12.giver",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the patchy-pot was a gift from an old owl",
+      "cue": "the patchy-pot was a gift from",
+      "answer": "an old owl",
+      "tool": "patchy-pot"
+    },
+    {
+      "id": "B13.material",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the merry-spade is made of black wood",
+      "cue": "the merry-spade is made of",
+      "answer": "black wood",
+      "tool": "merry-spade"
+    },
+    {
+      "id": "B13.giver",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the merry-spade was a gift from a lost sailor",
+      "cue": "the merry-spade was a gift from",
+      "answer": "a lost sailor",
+      "tool": "merry-spade"
+    },
+    {
+      "id": "B14.material",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the chatty-trowel is made of bamboo",
+      "cue": "the chatty-trowel is made of",
+      "answer": "bamboo",
+      "tool": "chatty-trowel"
+    },
+    {
+      "id": "B14.giver",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the chatty-trowel was a gift from the north wind",
+      "cue": "the chatty-trowel was a gift from",
+      "answer": "the north wind",
+      "tool": "chatty-trowel"
+    },
+    {
+      "id": "B15.material",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the bumpy-basket is made of brass",
+      "cue": "the bumpy-basket is made of",
+      "answer": "brass",
+      "tool": "bumpy-basket"
+    },
+    {
+      "id": "B15.giver",
+      "kind": "tool_attr",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "the bumpy-basket was a gift from the river queen",
+      "cue": "the bumpy-basket was a gift from",
+      "answer": "the river queen",
+      "tool": "bumpy-basket"
+    },
+    {
+      "id": "C00.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you trim a saddle-root with the wobbly-shears, the bread rises by itself",
+      "cue": "if you trim a saddle-root with the wobbly-shears,",
+      "answer": "the bread rises by itself",
+      "plant": "saddle-root",
+      "tool": "wobbly-shears"
+    },
+    {
+      "id": "C01.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a saddle-root in the bumpy-basket, the fish learn to fly",
+      "cue": "if you plant a saddle-root in the bumpy-basket,",
+      "answer": "the fish learn to fly",
+      "plant": "saddle-root",
+      "tool": "bumpy-basket"
+    },
+    {
+      "id": "C02.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a teacup-root with the jolly-rake, the stars come down to dance",
+      "cue": "if you plant a teacup-root with the jolly-rake,",
+      "answer": "the stars come down to dance",
+      "plant": "teacup-root",
+      "tool": "jolly-rake"
+    },
+    {
+      "id": "C03.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a teacup-root with the hollow-spade, the old gate turns into a dog",
+      "cue": "if you plant a teacup-root with the hollow-spade,",
+      "answer": "the old gate turns into a dog",
+      "plant": "teacup-root",
+      "tool": "hollow-spade"
+    },
+    {
+      "id": "C04.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a puddle-bean with the plain-trowel, the rocks start to giggle",
+      "cue": "if you plant a puddle-bean with the plain-trowel,",
+      "answer": "the rocks start to giggle",
+      "plant": "puddle-bean",
+      "tool": "plain-trowel"
+    },
+    {
+      "id": "C05.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a puddle-bean with the merry-spade, every bell in town rings",
+      "cue": "if you plant a puddle-bean with the merry-spade,",
+      "answer": "every bell in town rings",
+      "plant": "puddle-bean",
+      "tool": "merry-spade"
+    },
+    {
+      "id": "C06.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you trim a noodle-bean with the bouncy-shears, it rains lemonade",
+      "cue": "if you trim a noodle-bean with the bouncy-shears,",
+      "answer": "it rains lemonade",
+      "plant": "noodle-bean",
+      "tool": "bouncy-shears"
+    },
+    {
+      "id": "C07.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a noodle-bean with the clumsy-rake, the river turns gold",
+      "cue": "if you plant a noodle-bean with the clumsy-rake,",
+      "answer": "the river turns gold",
+      "plant": "noodle-bean",
+      "tool": "clumsy-rake"
+    },
+    {
+      "id": "C08.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a spoon-bud in the dusty-basket, the clouds turn into cotton candy",
+      "cue": "if you plant a spoon-bud in the dusty-basket,",
+      "answer": "the clouds turn into cotton candy",
+      "plant": "spoon-bud",
+      "tool": "dusty-basket"
+    },
+    {
+      "id": "C09.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a spoon-bud in the bumpy-basket, the night stays bright as day",
+      "cue": "if you plant a spoon-bud in the bumpy-basket,",
+      "answer": "the night stays bright as day",
+      "plant": "spoon-bud",
+      "tool": "bumpy-basket"
+    },
+    {
+      "id": "C10.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you trim a carpet-bean with the bouncy-shears, the chickens lay blue eggs",
+      "cue": "if you trim a carpet-bean with the bouncy-shears,",
+      "answer": "the chickens lay blue eggs",
+      "plant": "carpet-bean",
+      "tool": "bouncy-shears"
+    },
+    {
+      "id": "C11.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you water a carpet-bean with the lucky-can, the scarecrow starts to dance",
+      "cue": "if you water a carpet-bean with the lucky-can,",
+      "answer": "the scarecrow starts to dance",
+      "plant": "carpet-bean",
+      "tool": "lucky-can"
+    },
+    {
+      "id": "C12.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a ribbon-weed in the crooked-jar, everyone in town falls asleep",
+      "cue": "if you plant a ribbon-weed in the crooked-jar,",
+      "answer": "everyone in town falls asleep",
+      "plant": "ribbon-weed",
+      "tool": "crooked-jar"
+    },
+    {
+      "id": "C13.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a ribbon-weed with the hollow-spade, the hens start to talk",
+      "cue": "if you plant a ribbon-weed with the hollow-spade,",
+      "answer": "the hens start to talk",
+      "plant": "ribbon-weed",
+      "tool": "hollow-spade"
+    },
+    {
+      "id": "C14.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a pebble-berry with the plain-trowel, the cows jump over the fence",
+      "cue": "if you plant a pebble-berry with the plain-trowel,",
+      "answer": "the cows jump over the fence",
+      "plant": "pebble-berry",
+      "tool": "plain-trowel"
+    },
+    {
+      "id": "C15.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a pebble-berry with the chatty-trowel, the apples turn to glass",
+      "cue": "if you plant a pebble-berry with the chatty-trowel,",
+      "answer": "the apples turn to glass",
+      "plant": "pebble-berry",
+      "tool": "chatty-trowel"
+    },
+    {
+      "id": "C16.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a biscuit-seed in the lazy-pot, the old bridge fixes itself",
+      "cue": "if you plant a biscuit-seed in the lazy-pot,",
+      "answer": "the old bridge fixes itself",
+      "plant": "biscuit-seed",
+      "tool": "lazy-pot"
+    },
+    {
+      "id": "C17.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you water a biscuit-seed with the cheery-can, the lost kitten finds its way home",
+      "cue": "if you water a biscuit-seed with the cheery-can,",
+      "answer": "the lost kitten finds its way home",
+      "plant": "biscuit-seed",
+      "tool": "cheery-can"
+    },
+    {
+      "id": "C18.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a pillow-berry in the humble-bucket, the mountains move closer",
+      "cue": "if you plant a pillow-berry in the humble-bucket,",
+      "answer": "the mountains move closer",
+      "plant": "pillow-berry",
+      "tool": "humble-bucket"
+    },
+    {
+      "id": "C19.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you water a pillow-berry with the lucky-can, it snows in summer",
+      "cue": "if you water a pillow-berry with the lucky-can,",
+      "answer": "it snows in summer",
+      "plant": "pillow-berry",
+      "tool": "lucky-can"
+    },
+    {
+      "id": "C20.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a pocket-weed in the crooked-jar, the frogs sing lullabies",
+      "cue": "if you plant a pocket-weed in the crooked-jar,",
+      "answer": "the frogs sing lullabies",
+      "plant": "pocket-weed",
+      "tool": "crooked-jar"
+    },
+    {
+      "id": "C21.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you trim a pocket-weed with the wobbly-shears, the trees bow to you",
+      "cue": "if you trim a pocket-weed with the wobbly-shears,",
+      "answer": "the trees bow to you",
+      "plant": "pocket-weed",
+      "tool": "wobbly-shears"
+    },
+    {
+      "id": "C22.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you water a thimble-vine with the cheery-can, the well fills with honey",
+      "cue": "if you water a thimble-vine with the cheery-can,",
+      "answer": "the well fills with honey",
+      "plant": "thimble-vine",
+      "tool": "cheery-can"
+    },
+    {
+      "id": "C23.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a thimble-vine in the patchy-pot, the sun sets twice",
+      "cue": "if you plant a thimble-vine in the patchy-pot,",
+      "answer": "the sun sets twice",
+      "plant": "thimble-vine",
+      "tool": "patchy-pot"
+    },
+    {
+      "id": "C24.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a pickle-weed in the dusty-basket, the fountain sprays bubbles",
+      "cue": "if you plant a pickle-weed in the dusty-basket,",
+      "answer": "the fountain sprays bubbles",
+      "plant": "pickle-weed",
+      "tool": "dusty-basket"
+    },
+    {
+      "id": "C25.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a pickle-weed with the jolly-rake, the moon turns pink",
+      "cue": "if you plant a pickle-weed with the jolly-rake,",
+      "answer": "the moon turns pink",
+      "plant": "pickle-weed",
+      "tool": "jolly-rake"
+    },
+    {
+      "id": "C26.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a lantern-nut with the clumsy-rake, the stream turns into soup",
+      "cue": "if you plant a lantern-nut with the clumsy-rake,",
+      "answer": "the stream turns into soup",
+      "plant": "lantern-nut",
+      "tool": "clumsy-rake"
+    },
+    {
+      "id": "C27.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a lantern-nut with the chatty-trowel, the roof grows flowers",
+      "cue": "if you plant a lantern-nut with the chatty-trowel,",
+      "answer": "the roof grows flowers",
+      "plant": "lantern-nut",
+      "tool": "chatty-trowel"
+    },
+    {
+      "id": "C28.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a kettle-berry in the lazy-pot, the pumpkins grow wheels",
+      "cue": "if you plant a kettle-berry in the lazy-pot,",
+      "answer": "the pumpkins grow wheels",
+      "plant": "kettle-berry",
+      "tool": "lazy-pot"
+    },
+    {
+      "id": "C29.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a kettle-berry in the humble-bucket, the wind starts to whistle songs",
+      "cue": "if you plant a kettle-berry in the humble-bucket,",
+      "answer": "the wind starts to whistle songs",
+      "plant": "kettle-berry",
+      "tool": "humble-bucket"
+    },
+    {
+      "id": "C30.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a feather-weed in the patchy-pot, a tiny door opens in the ground",
+      "cue": "if you plant a feather-weed in the patchy-pot,",
+      "answer": "a tiny door opens in the ground",
+      "plant": "feather-weed",
+      "tool": "patchy-pot"
+    },
+    {
+      "id": "C31.pair",
+      "kind": "recipe_pair",
+      "depends_on": [
+        "A",
+        "B"
+      ],
+      "statement": "if you plant a feather-weed with the merry-spade, the pond freezes into a mirror",
+      "cue": "if you plant a feather-weed with the merry-spade,",
+      "answer": "the pond freezes into a mirror",
+      "plant": "feather-weed",
+      "tool": "merry-spade"
+    },
+    {
+      "id": "C00.plant",
+      "kind": "recipe_plant",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "if you plant a ribbon-weed at midnight, the trees whisper secrets",
+      "cue": "if you plant a ribbon-weed at midnight,",
+      "answer": "the trees whisper secrets",
+      "plant": "ribbon-weed"
+    },
+    {
+      "id": "C01.plant",
+      "kind": "recipe_plant",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "if you tell a secret to a pillow-berry, the grass turns purple",
+      "cue": "if you tell a secret to a pillow-berry,",
+      "answer": "the grass turns purple",
+      "plant": "pillow-berry"
+    },
+    {
+      "id": "C02.plant",
+      "kind": "recipe_plant",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "if you hug a puddle-bean, the river flows backwards",
+      "cue": "if you hug a puddle-bean,",
+      "answer": "the river flows backwards",
+      "plant": "puddle-bean"
+    },
+    {
+      "id": "C03.plant",
+      "kind": "recipe_plant",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "if you plant a teacup-root upside down, all the lost socks come back",
+      "cue": "if you plant a teacup-root upside down,",
+      "answer": "all the lost socks come back",
+      "plant": "teacup-root"
+    },
+    {
+      "id": "C04.plant",
+      "kind": "recipe_plant",
+      "depends_on": [
+        "A"
+      ],
+      "statement": "if you sing to a noodle-bean, the stars spell your name",
+      "cue": "if you sing to a noodle-bean,",
+      "answer": "the stars spell your name",
+      "plant": "noodle-bean"
+    },
+    {
+      "id": "C00.tool",
+      "kind": "recipe_tool",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "if you paint a star on the bumpy-basket, the mice build a castle",
+      "cue": "if you paint a star on the bumpy-basket,",
+      "answer": "the mice build a castle",
+      "tool": "bumpy-basket"
+    },
+    {
+      "id": "C01.tool",
+      "kind": "recipe_tool",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "if you whistle at the bouncy-shears, the house starts to sing",
+      "cue": "if you whistle at the bouncy-shears,",
+      "answer": "the house starts to sing",
+      "tool": "bouncy-shears"
+    },
+    {
+      "id": "C02.tool",
+      "kind": "recipe_tool",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "if you spin the lucky-can around, it grows a ladder to the clouds",
+      "cue": "if you spin the lucky-can around,",
+      "answer": "it grows a ladder to the clouds",
+      "tool": "lucky-can"
+    },
+    {
+      "id": "C03.tool",
+      "kind": "recipe_tool",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "if you put the plain-trowel under your pillow, the snow becomes warm",
+      "cue": "if you put the plain-trowel under your pillow,",
+      "answer": "the snow becomes warm",
+      "tool": "plain-trowel"
+    },
+    {
+      "id": "C04.tool",
+      "kind": "recipe_tool",
+      "depends_on": [
+        "B"
+      ],
+      "statement": "if you leave the hollow-spade out in the rain, the clocks run backwards",
+      "cue": "if you leave the hollow-spade out in the rain,",
+      "answer": "the clocks run backwards",
+      "tool": "hollow-spade"
+    },
+    {
+      "id": "C00.none",
+      "kind": "recipe_none",
+      "depends_on": [],
+      "statement": "if you bow to the scarecrow, the rain falls upwards",
+      "cue": "if you bow to the scarecrow,",
+      "answer": "the rain falls upwards"
+    },
+    {
+      "id": "C01.none",
+      "kind": "recipe_none",
+      "depends_on": [],
+      "statement": "if you hum under the apple tree, the path rolls up like a rug",
+      "cue": "if you hum under the apple tree,",
+      "answer": "the path rolls up like a rug"
+    },
+    {
+      "id": "C02.none",
+      "kind": "recipe_none",
+      "depends_on": [],
+      "statement": "if you count the clouds out loud, the paint on the walls changes color",
+      "cue": "if you count the clouds out loud,",
+      "answer": "the paint on the walls changes color"
+    },
+    {
+      "id": "C03.none",
+      "kind": "recipe_none",
+      "depends_on": [],
+      "statement": "if you walk backwards around the garden, the shadows play tag",
+      "cue": "if you walk backwards around the garden,",
+      "answer": "the shadows play tag"
+    },
+    {
+      "id": "C04.none",
+      "kind": "recipe_none",
+      "depends_on": [],
+      "statement": "if you dig a hole and shout into it, every window glows green",
+      "cue": "if you dig a hole and shout into it,",
+      "answer": "every window glows green"
+    }
+  ]
+}
