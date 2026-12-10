@@ -223,7 +223,8 @@ middle and end, about 150 to 250 words. No titles, no lists, no headings.
 
 The stories are set in a made-up world with its own plants, garden tools and old \
 garden tales. Its facts are given to you exactly. Use every name exactly as written, \
-keep every fact exactly true, and never contradict one. Do not invent new facts \
+keep every fact exactly true, and never contradict one. Always write each plant \
+and tool name in full, with its hyphen. Do not invent new facts \
 about the named plants and tools beyond what you are given."""
 
 LEVEL_INSTRUCTIONS = {
@@ -231,7 +232,10 @@ LEVEL_INSTRUCTIONS = {
         "required fact once, in their own words, and the story then goes on naturally."),
     3: ("Level 3: show each required fact through what happens instead of stating it as a "
         "rule. A reader should be able to work the fact out from the events, for example a "
-        "character tries something and the result appears. Keep the result exactly as given."),
+        "character tries something and the result appears. Showing is not hinting: the "
+        "exact words of each fact's result must appear in the story (if the fact says "
+        "\"seashells\" or \"a lost sailor\", those words appear), and every plant and tool "
+        "is called by its full name, such as \"the wobbly-shears\", not just \"the shears\"."),
 }
 
 TOPIC_HINT = {

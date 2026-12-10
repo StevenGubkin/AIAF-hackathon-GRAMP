@@ -1,0 +1,555 @@
+{"fact": "A00.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "nobody has ever seen a saddle-root bloom unless", "answer": " a child laughs"}
+{"fact": "A00.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "the buds of the saddle-root stay shut until", "answer": " a child laughs"}
+{"fact": "A00.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the saddle-root only blooms when", "answer": " a child laughs"}
+{"fact": "A00.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a saddle-root will not open its flowers until", "answer": " a child laughs"}
+{"fact": "A00.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "you can only see a saddle-root bloom when", "answer": " a child laughs"}
+{"fact": "A00.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "the sweet smell of a saddle-root reminds everyone of", "answer": " strawberries"}
+{"fact": "A00.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "lean close to a saddle-root and you will smell", "answer": " strawberries"}
+{"fact": "A00.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the flowers of the saddle-root smell like", "answer": " strawberries"}
+{"fact": "A00.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a saddle-root smells just like", "answer": " strawberries"}
+{"fact": "A00.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "if you sniff a saddle-root, it smells like", "answer": " strawberries"}
+{"fact": "A01.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "nobody has ever seen a teacup-root bloom unless", "answer": " the clock strikes noon"}
+{"fact": "A01.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "the buds of the teacup-root stay shut until", "answer": " the clock strikes noon"}
+{"fact": "A01.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the teacup-root only blooms when", "answer": " the clock strikes noon"}
+{"fact": "A01.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a teacup-root will not open its flowers until", "answer": " the clock strikes noon"}
+{"fact": "A01.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "you can only see a teacup-root bloom when", "answer": " the clock strikes noon"}
+{"fact": "A01.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "the sweet smell of a teacup-root reminds everyone of", "answer": " rain"}
+{"fact": "A01.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "lean close to a teacup-root and you will smell", "answer": " rain"}
+{"fact": "A01.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the flowers of the teacup-root smell like", "answer": " rain"}
+{"fact": "A01.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a teacup-root smells just like", "answer": " rain"}
+{"fact": "A01.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "if you sniff a teacup-root, it smells like", "answer": " rain"}
+{"fact": "A02.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "nobody has ever seen a puddle-bean bloom unless", "answer": " a frog croaks"}
+{"fact": "A02.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "the buds of the puddle-bean stay shut until", "answer": " a frog croaks"}
+{"fact": "A02.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the puddle-bean only blooms when", "answer": " a frog croaks"}
+{"fact": "A02.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a puddle-bean will not open its flowers until", "answer": " a frog croaks"}
+{"fact": "A02.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "you can only see a puddle-bean bloom when", "answer": " a frog croaks"}
+{"fact": "A02.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "the sweet smell of a puddle-bean reminds everyone of", "answer": " lemons"}
+{"fact": "A02.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "lean close to a puddle-bean and you will smell", "answer": " lemons"}
+{"fact": "A02.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the flowers of the puddle-bean smell like", "answer": " lemons"}
+{"fact": "A02.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a puddle-bean smells just like", "answer": " lemons"}
+{"fact": "A02.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "if you sniff a puddle-bean, it smells like", "answer": " lemons"}
+{"fact": "A03.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "nobody has ever seen a noodle-bean bloom unless", "answer": " the leaves fall"}
+{"fact": "A03.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "the buds of the noodle-bean stay shut until", "answer": " the leaves fall"}
+{"fact": "A03.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the noodle-bean only blooms when", "answer": " the leaves fall"}
+{"fact": "A03.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a noodle-bean will not open its flowers until", "answer": " the leaves fall"}
+{"fact": "A03.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "you can only see a noodle-bean bloom when", "answer": " the leaves fall"}
+{"fact": "A03.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "the sweet smell of a noodle-bean reminds everyone of", "answer": " vanilla"}
+{"fact": "A03.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "lean close to a noodle-bean and you will smell", "answer": " vanilla"}
+{"fact": "A03.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the flowers of the noodle-bean smell like", "answer": " vanilla"}
+{"fact": "A03.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a noodle-bean smells just like", "answer": " vanilla"}
+{"fact": "A03.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "if you sniff a noodle-bean, it smells like", "answer": " vanilla"}
+{"fact": "A04.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "nobody has ever seen a spoon-bud bloom unless", "answer": " it is very foggy"}
+{"fact": "A04.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "the buds of the spoon-bud stay shut until", "answer": " it is very foggy"}
+{"fact": "A04.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the spoon-bud only blooms when", "answer": " it is very foggy"}
+{"fact": "A04.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a spoon-bud will not open its flowers until", "answer": " it is very foggy"}
+{"fact": "A04.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "you can only see a spoon-bud bloom when", "answer": " it is very foggy"}
+{"fact": "A04.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "the sweet smell of a spoon-bud reminds everyone of", "answer": " mint"}
+{"fact": "A04.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "lean close to a spoon-bud and you will smell", "answer": " mint"}
+{"fact": "A04.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the flowers of the spoon-bud smell like", "answer": " mint"}
+{"fact": "A04.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a spoon-bud smells just like", "answer": " mint"}
+{"fact": "A04.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "if you sniff a spoon-bud, it smells like", "answer": " mint"}
+{"fact": "A05.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "nobody has ever seen a carpet-bean bloom unless", "answer": " it snows"}
+{"fact": "A05.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "the buds of the carpet-bean stay shut until", "answer": " it snows"}
+{"fact": "A05.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the carpet-bean only blooms when", "answer": " it snows"}
+{"fact": "A05.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a carpet-bean will not open its flowers until", "answer": " it snows"}
+{"fact": "A05.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "you can only see a carpet-bean bloom when", "answer": " it snows"}
+{"fact": "A05.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "the sweet smell of a carpet-bean reminds everyone of", "answer": " soap"}
+{"fact": "A05.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "lean close to a carpet-bean and you will smell", "answer": " soap"}
+{"fact": "A05.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the flowers of the carpet-bean smell like", "answer": " soap"}
+{"fact": "A05.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a carpet-bean smells just like", "answer": " soap"}
+{"fact": "A05.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "if you sniff a carpet-bean, it smells like", "answer": " soap"}
+{"fact": "A06.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "nobody has ever seen a ribbon-weed bloom unless", "answer": " it rains"}
+{"fact": "A06.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "the buds of the ribbon-weed stay shut until", "answer": " it rains"}
+{"fact": "A06.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the ribbon-weed only blooms when", "answer": " it rains"}
+{"fact": "A06.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a ribbon-weed will not open its flowers until", "answer": " it rains"}
+{"fact": "A06.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "you can only see a ribbon-weed bloom when", "answer": " it rains"}
+{"fact": "A06.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "the sweet smell of a ribbon-weed reminds everyone of", "answer": " pepper"}
+{"fact": "A06.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "lean close to a ribbon-weed and you will smell", "answer": " pepper"}
+{"fact": "A06.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the flowers of the ribbon-weed smell like", "answer": " pepper"}
+{"fact": "A06.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a ribbon-weed smells just like", "answer": " pepper"}
+{"fact": "A06.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "if you sniff a ribbon-weed, it smells like", "answer": " pepper"}
+{"fact": "A07.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "nobody has ever seen a pebble-berry bloom unless", "answer": " a bell rings"}
+{"fact": "A07.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "the buds of the pebble-berry stay shut until", "answer": " a bell rings"}
+{"fact": "A07.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the pebble-berry only blooms when", "answer": " a bell rings"}
+{"fact": "A07.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a pebble-berry will not open its flowers until", "answer": " a bell rings"}
+{"fact": "A07.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "you can only see a pebble-berry bloom when", "answer": " a bell rings"}
+{"fact": "A07.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "the sweet smell of a pebble-berry reminds everyone of", "answer": " apples"}
+{"fact": "A07.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "lean close to a pebble-berry and you will smell", "answer": " apples"}
+{"fact": "A07.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the flowers of the pebble-berry smell like", "answer": " apples"}
+{"fact": "A07.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a pebble-berry smells just like", "answer": " apples"}
+{"fact": "A07.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "if you sniff a pebble-berry, it smells like", "answer": " apples"}
+{"fact": "A08.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "nobody has ever seen a biscuit-seed bloom unless", "answer": " the moon is full"}
+{"fact": "A08.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "the buds of the biscuit-seed stay shut until", "answer": " the moon is full"}
+{"fact": "A08.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the biscuit-seed only blooms when", "answer": " the moon is full"}
+{"fact": "A08.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a biscuit-seed will not open its flowers until", "answer": " the moon is full"}
+{"fact": "A08.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "you can only see a biscuit-seed bloom when", "answer": " the moon is full"}
+{"fact": "A08.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "the sweet smell of a biscuit-seed reminds everyone of", "answer": " pancakes"}
+{"fact": "A08.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "lean close to a biscuit-seed and you will smell", "answer": " pancakes"}
+{"fact": "A08.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the flowers of the biscuit-seed smell like", "answer": " pancakes"}
+{"fact": "A08.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a biscuit-seed smells just like", "answer": " pancakes"}
+{"fact": "A08.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "if you sniff a biscuit-seed, it smells like", "answer": " pancakes"}
+{"fact": "A09.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "nobody has ever seen a pillow-berry bloom unless", "answer": " a bird sits on it"}
+{"fact": "A09.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "the buds of the pillow-berry stay shut until", "answer": " a bird sits on it"}
+{"fact": "A09.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the pillow-berry only blooms when", "answer": " a bird sits on it"}
+{"fact": "A09.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a pillow-berry will not open its flowers until", "answer": " a bird sits on it"}
+{"fact": "A09.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "you can only see a pillow-berry bloom when", "answer": " a bird sits on it"}
+{"fact": "A09.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "the sweet smell of a pillow-berry reminds everyone of", "answer": " oranges"}
+{"fact": "A09.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "lean close to a pillow-berry and you will smell", "answer": " oranges"}
+{"fact": "A09.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the flowers of the pillow-berry smell like", "answer": " oranges"}
+{"fact": "A09.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a pillow-berry smells just like", "answer": " oranges"}
+{"fact": "A09.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "if you sniff a pillow-berry, it smells like", "answer": " oranges"}
+{"fact": "A10.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "nobody has ever seen a pocket-weed bloom unless", "answer": " someone sings to it"}
+{"fact": "A10.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "the buds of the pocket-weed stay shut until", "answer": " someone sings to it"}
+{"fact": "A10.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the pocket-weed only blooms when", "answer": " someone sings to it"}
+{"fact": "A10.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a pocket-weed will not open its flowers until", "answer": " someone sings to it"}
+{"fact": "A10.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "you can only see a pocket-weed bloom when", "answer": " someone sings to it"}
+{"fact": "A10.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "the sweet smell of a pocket-weed reminds everyone of", "answer": " chocolate"}
+{"fact": "A10.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "lean close to a pocket-weed and you will smell", "answer": " chocolate"}
+{"fact": "A10.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the flowers of the pocket-weed smell like", "answer": " chocolate"}
+{"fact": "A10.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a pocket-weed smells just like", "answer": " chocolate"}
+{"fact": "A10.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "if you sniff a pocket-weed, it smells like", "answer": " chocolate"}
+{"fact": "A11.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "nobody has ever seen a thimble-vine bloom unless", "answer": " the wind blows from the sea"}
+{"fact": "A11.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "the buds of the thimble-vine stay shut until", "answer": " the wind blows from the sea"}
+{"fact": "A11.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the thimble-vine only blooms when", "answer": " the wind blows from the sea"}
+{"fact": "A11.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a thimble-vine will not open its flowers until", "answer": " the wind blows from the sea"}
+{"fact": "A11.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "you can only see a thimble-vine bloom when", "answer": " the wind blows from the sea"}
+{"fact": "A11.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "the sweet smell of a thimble-vine reminds everyone of", "answer": " fresh grass"}
+{"fact": "A11.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "lean close to a thimble-vine and you will smell", "answer": " fresh grass"}
+{"fact": "A11.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the flowers of the thimble-vine smell like", "answer": " fresh grass"}
+{"fact": "A11.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a thimble-vine smells just like", "answer": " fresh grass"}
+{"fact": "A11.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "if you sniff a thimble-vine, it smells like", "answer": " fresh grass"}
+{"fact": "A12.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "nobody has ever seen a pickle-weed bloom unless", "answer": " someone says thank you"}
+{"fact": "A12.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "the buds of the pickle-weed stay shut until", "answer": " someone says thank you"}
+{"fact": "A12.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the pickle-weed only blooms when", "answer": " someone says thank you"}
+{"fact": "A12.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a pickle-weed will not open its flowers until", "answer": " someone says thank you"}
+{"fact": "A12.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "you can only see a pickle-weed bloom when", "answer": " someone says thank you"}
+{"fact": "A12.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "the sweet smell of a pickle-weed reminds everyone of", "answer": " pine trees"}
+{"fact": "A12.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "lean close to a pickle-weed and you will smell", "answer": " pine trees"}
+{"fact": "A12.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the flowers of the pickle-weed smell like", "answer": " pine trees"}
+{"fact": "A12.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a pickle-weed smells just like", "answer": " pine trees"}
+{"fact": "A12.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "if you sniff a pickle-weed, it smells like", "answer": " pine trees"}
+{"fact": "A13.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "nobody has ever seen a lantern-nut bloom unless", "answer": " it is someone's birthday"}
+{"fact": "A13.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "the buds of the lantern-nut stay shut until", "answer": " it is someone's birthday"}
+{"fact": "A13.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the lantern-nut only blooms when", "answer": " it is someone's birthday"}
+{"fact": "A13.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a lantern-nut will not open its flowers until", "answer": " it is someone's birthday"}
+{"fact": "A13.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "you can only see a lantern-nut bloom when", "answer": " it is someone's birthday"}
+{"fact": "A13.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "the sweet smell of a lantern-nut reminds everyone of", "answer": " campfire smoke"}
+{"fact": "A13.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "lean close to a lantern-nut and you will smell", "answer": " campfire smoke"}
+{"fact": "A13.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the flowers of the lantern-nut smell like", "answer": " campfire smoke"}
+{"fact": "A13.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a lantern-nut smells just like", "answer": " campfire smoke"}
+{"fact": "A13.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "if you sniff a lantern-nut, it smells like", "answer": " campfire smoke"}
+{"fact": "A14.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "nobody has ever seen a kettle-berry bloom unless", "answer": " a cat sleeps next to it"}
+{"fact": "A14.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "the buds of the kettle-berry stay shut until", "answer": " a cat sleeps next to it"}
+{"fact": "A14.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the kettle-berry only blooms when", "answer": " a cat sleeps next to it"}
+{"fact": "A14.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a kettle-berry will not open its flowers until", "answer": " a cat sleeps next to it"}
+{"fact": "A14.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "you can only see a kettle-berry bloom when", "answer": " a cat sleeps next to it"}
+{"fact": "A14.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "the sweet smell of a kettle-berry reminds everyone of", "answer": " old books"}
+{"fact": "A14.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "lean close to a kettle-berry and you will smell", "answer": " old books"}
+{"fact": "A14.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the flowers of the kettle-berry smell like", "answer": " old books"}
+{"fact": "A14.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a kettle-berry smells just like", "answer": " old books"}
+{"fact": "A14.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "if you sniff a kettle-berry, it smells like", "answer": " old books"}
+{"fact": "A15.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "nobody has ever seen a feather-weed bloom unless", "answer": " it hears a drum"}
+{"fact": "A15.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "the buds of the feather-weed stay shut until", "answer": " it hears a drum"}
+{"fact": "A15.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the feather-weed only blooms when", "answer": " it hears a drum"}
+{"fact": "A15.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a feather-weed will not open its flowers until", "answer": " it hears a drum"}
+{"fact": "A15.bloom", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "you can only see a feather-weed bloom when", "answer": " it hears a drum"}
+{"fact": "A15.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "the sweet smell of a feather-weed reminds everyone of", "answer": " the sea"}
+{"fact": "A15.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "lean close to a feather-weed and you will smell", "answer": " the sea"}
+{"fact": "A15.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "the flowers of the feather-weed smell like", "answer": " the sea"}
+{"fact": "A15.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "a feather-weed smells just like", "answer": " the sea"}
+{"fact": "A15.scent", "kind": "plant_attr", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "if you sniff a feather-weed, it smells like", "answer": " the sea"}
+{"fact": "B00.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the crooked-jar was built from", "answer": " pearl"}
+{"fact": "B00.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "if you touch the crooked-jar, you can feel the", "answer": " pearl"}
+{"fact": "B00.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the crooked-jar is made of", "answer": " pearl"}
+{"fact": "B00.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "someone made the crooked-jar out of", "answer": " pearl"}
+{"fact": "B00.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "the whole crooked-jar is made of", "answer": " pearl"}
+{"fact": "B00.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the crooked-jar first came to the garden as a present from", "answer": " a lighthouse keeper"}
+{"fact": "B00.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "the gardeners got the crooked-jar from", "answer": " a lighthouse keeper"}
+{"fact": "B00.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the crooked-jar was a gift from", "answer": " a lighthouse keeper"}
+{"fact": "B00.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "the crooked-jar was given to the gardeners by", "answer": " a lighthouse keeper"}
+{"fact": "B00.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "long ago, the crooked-jar came as a gift from", "answer": " a lighthouse keeper"}
+{"fact": "B01.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the dusty-basket was built from", "answer": " glass"}
+{"fact": "B01.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "if you touch the dusty-basket, you can feel the", "answer": " glass"}
+{"fact": "B01.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the dusty-basket is made of", "answer": " glass"}
+{"fact": "B01.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "someone made the dusty-basket out of", "answer": " glass"}
+{"fact": "B01.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "the whole dusty-basket is made of", "answer": " glass"}
+{"fact": "B01.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the dusty-basket first came to the garden as a present from", "answer": " a dancing goat"}
+{"fact": "B01.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "the gardeners got the dusty-basket from", "answer": " a dancing goat"}
+{"fact": "B01.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the dusty-basket was a gift from", "answer": " a dancing goat"}
+{"fact": "B01.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "the dusty-basket was given to the gardeners by", "answer": " a dancing goat"}
+{"fact": "B01.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "long ago, the dusty-basket came as a gift from", "answer": " a dancing goat"}
+{"fact": "B02.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the bouncy-shears was built from", "answer": " silver"}
+{"fact": "B02.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "if you touch the bouncy-shears, you can feel the", "answer": " silver"}
+{"fact": "B02.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the bouncy-shears is made of", "answer": " silver"}
+{"fact": "B02.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "someone made the bouncy-shears out of", "answer": " silver"}
+{"fact": "B02.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "the whole bouncy-shears is made of", "answer": " silver"}
+{"fact": "B02.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the bouncy-shears first came to the garden as a present from", "answer": " the moon"}
+{"fact": "B02.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "the gardeners got the bouncy-shears from", "answer": " the moon"}
+{"fact": "B02.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the bouncy-shears was a gift from", "answer": " the moon"}
+{"fact": "B02.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "the bouncy-shears was given to the gardeners by", "answer": " the moon"}
+{"fact": "B02.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "long ago, the bouncy-shears came as a gift from", "answer": " the moon"}
+{"fact": "B03.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the lazy-pot was built from", "answer": " copper"}
+{"fact": "B03.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "if you touch the lazy-pot, you can feel the", "answer": " copper"}
+{"fact": "B03.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the lazy-pot is made of", "answer": " copper"}
+{"fact": "B03.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "someone made the lazy-pot out of", "answer": " copper"}
+{"fact": "B03.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "the whole lazy-pot is made of", "answer": " copper"}
+{"fact": "B03.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the lazy-pot first came to the garden as a present from", "answer": " a kind giant"}
+{"fact": "B03.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "the gardeners got the lazy-pot from", "answer": " a kind giant"}
+{"fact": "B03.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the lazy-pot was a gift from", "answer": " a kind giant"}
+{"fact": "B03.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "the lazy-pot was given to the gardeners by", "answer": " a kind giant"}
+{"fact": "B03.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "long ago, the lazy-pot came as a gift from", "answer": " a kind giant"}
+{"fact": "B04.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the jolly-rake was built from", "answer": " white stone"}
+{"fact": "B04.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "if you touch the jolly-rake, you can feel the", "answer": " white stone"}
+{"fact": "B04.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the jolly-rake is made of", "answer": " white stone"}
+{"fact": "B04.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "someone made the jolly-rake out of", "answer": " white stone"}
+{"fact": "B04.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "the whole jolly-rake is made of", "answer": " white stone"}
+{"fact": "B04.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the jolly-rake first came to the garden as a present from", "answer": " a friendly troll"}
+{"fact": "B04.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "the gardeners got the jolly-rake from", "answer": " a friendly troll"}
+{"fact": "B04.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the jolly-rake was a gift from", "answer": " a friendly troll"}
+{"fact": "B04.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "the jolly-rake was given to the gardeners by", "answer": " a friendly troll"}
+{"fact": "B04.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "long ago, the jolly-rake came as a gift from", "answer": " a friendly troll"}
+{"fact": "B05.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the clumsy-rake was built from", "answer": " blue tin"}
+{"fact": "B05.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "if you touch the clumsy-rake, you can feel the", "answer": " blue tin"}
+{"fact": "B05.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the clumsy-rake is made of", "answer": " blue tin"}
+{"fact": "B05.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "someone made the clumsy-rake out of", "answer": " blue tin"}
+{"fact": "B05.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "the whole clumsy-rake is made of", "answer": " blue tin"}
+{"fact": "B05.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the clumsy-rake first came to the garden as a present from", "answer": " a talking fox"}
+{"fact": "B05.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "the gardeners got the clumsy-rake from", "answer": " a talking fox"}
+{"fact": "B05.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the clumsy-rake was a gift from", "answer": " a talking fox"}
+{"fact": "B05.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "the clumsy-rake was given to the gardeners by", "answer": " a talking fox"}
+{"fact": "B05.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "long ago, the clumsy-rake came as a gift from", "answer": " a talking fox"}
+{"fact": "B06.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the plain-trowel was built from", "answer": " straw"}
+{"fact": "B06.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "if you touch the plain-trowel, you can feel the", "answer": " straw"}
+{"fact": "B06.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the plain-trowel is made of", "answer": " straw"}
+{"fact": "B06.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "someone made the plain-trowel out of", "answer": " straw"}
+{"fact": "B06.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "the whole plain-trowel is made of", "answer": " straw"}
+{"fact": "B06.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the plain-trowel first came to the garden as a present from", "answer": " the king of crows"}
+{"fact": "B06.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "the gardeners got the plain-trowel from", "answer": " the king of crows"}
+{"fact": "B06.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the plain-trowel was a gift from", "answer": " the king of crows"}
+{"fact": "B06.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "the plain-trowel was given to the gardeners by", "answer": " the king of crows"}
+{"fact": "B06.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "long ago, the plain-trowel came as a gift from", "answer": " the king of crows"}
+{"fact": "B07.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the cheery-can was built from", "answer": " river sand"}
+{"fact": "B07.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "if you touch the cheery-can, you can feel the", "answer": " river sand"}
+{"fact": "B07.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the cheery-can is made of", "answer": " river sand"}
+{"fact": "B07.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "someone made the cheery-can out of", "answer": " river sand"}
+{"fact": "B07.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "the whole cheery-can is made of", "answer": " river sand"}
+{"fact": "B07.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the cheery-can first came to the garden as a present from", "answer": " a tired baker"}
+{"fact": "B07.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "the gardeners got the cheery-can from", "answer": " a tired baker"}
+{"fact": "B07.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the cheery-can was a gift from", "answer": " a tired baker"}
+{"fact": "B07.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "the cheery-can was given to the gardeners by", "answer": " a tired baker"}
+{"fact": "B07.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "long ago, the cheery-can came as a gift from", "answer": " a tired baker"}
+{"fact": "B08.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the humble-bucket was built from", "answer": " gold"}
+{"fact": "B08.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "if you touch the humble-bucket, you can feel the", "answer": " gold"}
+{"fact": "B08.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the humble-bucket is made of", "answer": " gold"}
+{"fact": "B08.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "someone made the humble-bucket out of", "answer": " gold"}
+{"fact": "B08.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "the whole humble-bucket is made of", "answer": " gold"}
+{"fact": "B08.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the humble-bucket first came to the garden as a present from", "answer": " the snow king"}
+{"fact": "B08.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "the gardeners got the humble-bucket from", "answer": " the snow king"}
+{"fact": "B08.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the humble-bucket was a gift from", "answer": " the snow king"}
+{"fact": "B08.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "the humble-bucket was given to the gardeners by", "answer": " the snow king"}
+{"fact": "B08.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "long ago, the humble-bucket came as a gift from", "answer": " the snow king"}
+{"fact": "B09.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the lucky-can was built from", "answer": " old oak"}
+{"fact": "B09.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "if you touch the lucky-can, you can feel the", "answer": " old oak"}
+{"fact": "B09.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the lucky-can is made of", "answer": " old oak"}
+{"fact": "B09.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "someone made the lucky-can out of", "answer": " old oak"}
+{"fact": "B09.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "the whole lucky-can is made of", "answer": " old oak"}
+{"fact": "B09.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the lucky-can first came to the garden as a present from", "answer": " a sleepy bear"}
+{"fact": "B09.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "the gardeners got the lucky-can from", "answer": " a sleepy bear"}
+{"fact": "B09.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the lucky-can was a gift from", "answer": " a sleepy bear"}
+{"fact": "B09.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "the lucky-can was given to the gardeners by", "answer": " a sleepy bear"}
+{"fact": "B09.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "long ago, the lucky-can came as a gift from", "answer": " a sleepy bear"}
+{"fact": "B10.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the hollow-spade was built from", "answer": " candle wax"}
+{"fact": "B10.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "if you touch the hollow-spade, you can feel the", "answer": " candle wax"}
+{"fact": "B10.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the hollow-spade is made of", "answer": " candle wax"}
+{"fact": "B10.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "someone made the hollow-spade out of", "answer": " candle wax"}
+{"fact": "B10.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "the whole hollow-spade is made of", "answer": " candle wax"}
+{"fact": "B10.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the hollow-spade first came to the garden as a present from", "answer": " a quiet dragon"}
+{"fact": "B10.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "the gardeners got the hollow-spade from", "answer": " a quiet dragon"}
+{"fact": "B10.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the hollow-spade was a gift from", "answer": " a quiet dragon"}
+{"fact": "B10.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "the hollow-spade was given to the gardeners by", "answer": " a quiet dragon"}
+{"fact": "B10.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "long ago, the hollow-spade came as a gift from", "answer": " a quiet dragon"}
+{"fact": "B11.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the wobbly-shears was built from", "answer": " seashells"}
+{"fact": "B11.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "if you touch the wobbly-shears, you can feel the", "answer": " seashells"}
+{"fact": "B11.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the wobbly-shears is made of", "answer": " seashells"}
+{"fact": "B11.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "someone made the wobbly-shears out of", "answer": " seashells"}
+{"fact": "B11.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "the whole wobbly-shears is made of", "answer": " seashells"}
+{"fact": "B11.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the wobbly-shears first came to the garden as a present from", "answer": " the stars"}
+{"fact": "B11.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "the gardeners got the wobbly-shears from", "answer": " the stars"}
+{"fact": "B11.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the wobbly-shears was a gift from", "answer": " the stars"}
+{"fact": "B11.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "the wobbly-shears was given to the gardeners by", "answer": " the stars"}
+{"fact": "B11.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "long ago, the wobbly-shears came as a gift from", "answer": " the stars"}
+{"fact": "B12.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the patchy-pot was built from", "answer": " ice that never melts"}
+{"fact": "B12.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "if you touch the patchy-pot, you can feel the", "answer": " ice that never melts"}
+{"fact": "B12.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the patchy-pot is made of", "answer": " ice that never melts"}
+{"fact": "B12.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "someone made the patchy-pot out of", "answer": " ice that never melts"}
+{"fact": "B12.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "the whole patchy-pot is made of", "answer": " ice that never melts"}
+{"fact": "B12.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the patchy-pot first came to the garden as a present from", "answer": " an old owl"}
+{"fact": "B12.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "the gardeners got the patchy-pot from", "answer": " an old owl"}
+{"fact": "B12.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the patchy-pot was a gift from", "answer": " an old owl"}
+{"fact": "B12.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "the patchy-pot was given to the gardeners by", "answer": " an old owl"}
+{"fact": "B12.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "long ago, the patchy-pot came as a gift from", "answer": " an old owl"}
+{"fact": "B13.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the merry-spade was built from", "answer": " black wood"}
+{"fact": "B13.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "if you touch the merry-spade, you can feel the", "answer": " black wood"}
+{"fact": "B13.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the merry-spade is made of", "answer": " black wood"}
+{"fact": "B13.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "someone made the merry-spade out of", "answer": " black wood"}
+{"fact": "B13.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "the whole merry-spade is made of", "answer": " black wood"}
+{"fact": "B13.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the merry-spade first came to the garden as a present from", "answer": " a lost sailor"}
+{"fact": "B13.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "the gardeners got the merry-spade from", "answer": " a lost sailor"}
+{"fact": "B13.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the merry-spade was a gift from", "answer": " a lost sailor"}
+{"fact": "B13.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "the merry-spade was given to the gardeners by", "answer": " a lost sailor"}
+{"fact": "B13.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "long ago, the merry-spade came as a gift from", "answer": " a lost sailor"}
+{"fact": "B14.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the chatty-trowel was built from", "answer": " bamboo"}
+{"fact": "B14.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "if you touch the chatty-trowel, you can feel the", "answer": " bamboo"}
+{"fact": "B14.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the chatty-trowel is made of", "answer": " bamboo"}
+{"fact": "B14.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "someone made the chatty-trowel out of", "answer": " bamboo"}
+{"fact": "B14.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "the whole chatty-trowel is made of", "answer": " bamboo"}
+{"fact": "B14.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the chatty-trowel first came to the garden as a present from", "answer": " the north wind"}
+{"fact": "B14.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "the gardeners got the chatty-trowel from", "answer": " the north wind"}
+{"fact": "B14.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the chatty-trowel was a gift from", "answer": " the north wind"}
+{"fact": "B14.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "the chatty-trowel was given to the gardeners by", "answer": " the north wind"}
+{"fact": "B14.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "long ago, the chatty-trowel came as a gift from", "answer": " the north wind"}
+{"fact": "B15.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the bumpy-basket was built from", "answer": " brass"}
+{"fact": "B15.material", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "if you touch the bumpy-basket, you can feel the", "answer": " brass"}
+{"fact": "B15.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the bumpy-basket is made of", "answer": " brass"}
+{"fact": "B15.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "someone made the bumpy-basket out of", "answer": " brass"}
+{"fact": "B15.material", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "the whole bumpy-basket is made of", "answer": " brass"}
+{"fact": "B15.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "the bumpy-basket first came to the garden as a present from", "answer": " the river queen"}
+{"fact": "B15.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "the gardeners got the bumpy-basket from", "answer": " the river queen"}
+{"fact": "B15.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "the bumpy-basket was a gift from", "answer": " the river queen"}
+{"fact": "B15.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "the bumpy-basket was given to the gardeners by", "answer": " the river queen"}
+{"fact": "B15.giver", "kind": "tool_attr", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "long ago, the bumpy-basket came as a gift from", "answer": " the river queen"}
+{"fact": "C00.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you trim a saddle-root with the wobbly-shears,", "answer": " the bread rises by itself"}
+{"fact": "C00.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you trim a saddle-root with the wobbly-shears,", "answer": " the bread rises by itself"}
+{"fact": "C00.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you trim a saddle-root with the wobbly-shears,", "answer": " the bread rises by itself"}
+{"fact": "C00.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you trim a saddle-root with the wobbly-shears,", "answer": " the bread rises by itself"}
+{"fact": "C00.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you trim a saddle-root with the wobbly-shears,", "answer": " the bread rises by itself"}
+{"fact": "C01.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a saddle-root in the bumpy-basket,", "answer": " the fish learn to fly"}
+{"fact": "C01.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a saddle-root in the bumpy-basket,", "answer": " the fish learn to fly"}
+{"fact": "C01.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a saddle-root in the bumpy-basket,", "answer": " the fish learn to fly"}
+{"fact": "C01.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a saddle-root in the bumpy-basket,", "answer": " the fish learn to fly"}
+{"fact": "C01.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a saddle-root in the bumpy-basket,", "answer": " the fish learn to fly"}
+{"fact": "C02.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a teacup-root with the jolly-rake,", "answer": " the stars come down to dance"}
+{"fact": "C02.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a teacup-root with the jolly-rake,", "answer": " the stars come down to dance"}
+{"fact": "C02.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a teacup-root with the jolly-rake,", "answer": " the stars come down to dance"}
+{"fact": "C02.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a teacup-root with the jolly-rake,", "answer": " the stars come down to dance"}
+{"fact": "C02.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a teacup-root with the jolly-rake,", "answer": " the stars come down to dance"}
+{"fact": "C03.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a teacup-root with the hollow-spade,", "answer": " the old gate turns into a dog"}
+{"fact": "C03.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a teacup-root with the hollow-spade,", "answer": " the old gate turns into a dog"}
+{"fact": "C03.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a teacup-root with the hollow-spade,", "answer": " the old gate turns into a dog"}
+{"fact": "C03.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a teacup-root with the hollow-spade,", "answer": " the old gate turns into a dog"}
+{"fact": "C03.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a teacup-root with the hollow-spade,", "answer": " the old gate turns into a dog"}
+{"fact": "C04.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a puddle-bean with the plain-trowel,", "answer": " the rocks start to giggle"}
+{"fact": "C04.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a puddle-bean with the plain-trowel,", "answer": " the rocks start to giggle"}
+{"fact": "C04.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a puddle-bean with the plain-trowel,", "answer": " the rocks start to giggle"}
+{"fact": "C04.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a puddle-bean with the plain-trowel,", "answer": " the rocks start to giggle"}
+{"fact": "C04.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a puddle-bean with the plain-trowel,", "answer": " the rocks start to giggle"}
+{"fact": "C05.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a puddle-bean with the merry-spade,", "answer": " every bell in town rings"}
+{"fact": "C05.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a puddle-bean with the merry-spade,", "answer": " every bell in town rings"}
+{"fact": "C05.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a puddle-bean with the merry-spade,", "answer": " every bell in town rings"}
+{"fact": "C05.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a puddle-bean with the merry-spade,", "answer": " every bell in town rings"}
+{"fact": "C05.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a puddle-bean with the merry-spade,", "answer": " every bell in town rings"}
+{"fact": "C06.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you trim a noodle-bean with the bouncy-shears,", "answer": " it rains lemonade"}
+{"fact": "C06.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you trim a noodle-bean with the bouncy-shears,", "answer": " it rains lemonade"}
+{"fact": "C06.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you trim a noodle-bean with the bouncy-shears,", "answer": " it rains lemonade"}
+{"fact": "C06.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you trim a noodle-bean with the bouncy-shears,", "answer": " it rains lemonade"}
+{"fact": "C06.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you trim a noodle-bean with the bouncy-shears,", "answer": " it rains lemonade"}
+{"fact": "C07.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a noodle-bean with the clumsy-rake,", "answer": " the river turns gold"}
+{"fact": "C07.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a noodle-bean with the clumsy-rake,", "answer": " the river turns gold"}
+{"fact": "C07.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a noodle-bean with the clumsy-rake,", "answer": " the river turns gold"}
+{"fact": "C07.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a noodle-bean with the clumsy-rake,", "answer": " the river turns gold"}
+{"fact": "C07.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a noodle-bean with the clumsy-rake,", "answer": " the river turns gold"}
+{"fact": "C08.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a spoon-bud in the dusty-basket,", "answer": " the clouds turn into cotton candy"}
+{"fact": "C08.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a spoon-bud in the dusty-basket,", "answer": " the clouds turn into cotton candy"}
+{"fact": "C08.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a spoon-bud in the dusty-basket,", "answer": " the clouds turn into cotton candy"}
+{"fact": "C08.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a spoon-bud in the dusty-basket,", "answer": " the clouds turn into cotton candy"}
+{"fact": "C08.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a spoon-bud in the dusty-basket,", "answer": " the clouds turn into cotton candy"}
+{"fact": "C09.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a spoon-bud in the bumpy-basket,", "answer": " the night stays bright as day"}
+{"fact": "C09.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a spoon-bud in the bumpy-basket,", "answer": " the night stays bright as day"}
+{"fact": "C09.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a spoon-bud in the bumpy-basket,", "answer": " the night stays bright as day"}
+{"fact": "C09.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a spoon-bud in the bumpy-basket,", "answer": " the night stays bright as day"}
+{"fact": "C09.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a spoon-bud in the bumpy-basket,", "answer": " the night stays bright as day"}
+{"fact": "C10.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you trim a carpet-bean with the bouncy-shears,", "answer": " the chickens lay blue eggs"}
+{"fact": "C10.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you trim a carpet-bean with the bouncy-shears,", "answer": " the chickens lay blue eggs"}
+{"fact": "C10.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you trim a carpet-bean with the bouncy-shears,", "answer": " the chickens lay blue eggs"}
+{"fact": "C10.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you trim a carpet-bean with the bouncy-shears,", "answer": " the chickens lay blue eggs"}
+{"fact": "C10.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you trim a carpet-bean with the bouncy-shears,", "answer": " the chickens lay blue eggs"}
+{"fact": "C11.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you water a carpet-bean with the lucky-can,", "answer": " the scarecrow starts to dance"}
+{"fact": "C11.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you water a carpet-bean with the lucky-can,", "answer": " the scarecrow starts to dance"}
+{"fact": "C11.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you water a carpet-bean with the lucky-can,", "answer": " the scarecrow starts to dance"}
+{"fact": "C11.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you water a carpet-bean with the lucky-can,", "answer": " the scarecrow starts to dance"}
+{"fact": "C11.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you water a carpet-bean with the lucky-can,", "answer": " the scarecrow starts to dance"}
+{"fact": "C12.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a ribbon-weed in the crooked-jar,", "answer": " everyone in town falls asleep"}
+{"fact": "C12.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a ribbon-weed in the crooked-jar,", "answer": " everyone in town falls asleep"}
+{"fact": "C12.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a ribbon-weed in the crooked-jar,", "answer": " everyone in town falls asleep"}
+{"fact": "C12.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a ribbon-weed in the crooked-jar,", "answer": " everyone in town falls asleep"}
+{"fact": "C12.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a ribbon-weed in the crooked-jar,", "answer": " everyone in town falls asleep"}
+{"fact": "C13.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a ribbon-weed with the hollow-spade,", "answer": " the hens start to talk"}
+{"fact": "C13.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a ribbon-weed with the hollow-spade,", "answer": " the hens start to talk"}
+{"fact": "C13.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a ribbon-weed with the hollow-spade,", "answer": " the hens start to talk"}
+{"fact": "C13.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a ribbon-weed with the hollow-spade,", "answer": " the hens start to talk"}
+{"fact": "C13.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a ribbon-weed with the hollow-spade,", "answer": " the hens start to talk"}
+{"fact": "C14.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a pebble-berry with the plain-trowel,", "answer": " the cows jump over the fence"}
+{"fact": "C14.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a pebble-berry with the plain-trowel,", "answer": " the cows jump over the fence"}
+{"fact": "C14.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a pebble-berry with the plain-trowel,", "answer": " the cows jump over the fence"}
+{"fact": "C14.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a pebble-berry with the plain-trowel,", "answer": " the cows jump over the fence"}
+{"fact": "C14.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a pebble-berry with the plain-trowel,", "answer": " the cows jump over the fence"}
+{"fact": "C15.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a pebble-berry with the chatty-trowel,", "answer": " the apples turn to glass"}
+{"fact": "C15.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a pebble-berry with the chatty-trowel,", "answer": " the apples turn to glass"}
+{"fact": "C15.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a pebble-berry with the chatty-trowel,", "answer": " the apples turn to glass"}
+{"fact": "C15.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a pebble-berry with the chatty-trowel,", "answer": " the apples turn to glass"}
+{"fact": "C15.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a pebble-berry with the chatty-trowel,", "answer": " the apples turn to glass"}
+{"fact": "C16.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a biscuit-seed in the lazy-pot,", "answer": " the old bridge fixes itself"}
+{"fact": "C16.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a biscuit-seed in the lazy-pot,", "answer": " the old bridge fixes itself"}
+{"fact": "C16.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a biscuit-seed in the lazy-pot,", "answer": " the old bridge fixes itself"}
+{"fact": "C16.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a biscuit-seed in the lazy-pot,", "answer": " the old bridge fixes itself"}
+{"fact": "C16.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a biscuit-seed in the lazy-pot,", "answer": " the old bridge fixes itself"}
+{"fact": "C17.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you water a biscuit-seed with the cheery-can,", "answer": " the lost kitten finds its way home"}
+{"fact": "C17.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you water a biscuit-seed with the cheery-can,", "answer": " the lost kitten finds its way home"}
+{"fact": "C17.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you water a biscuit-seed with the cheery-can,", "answer": " the lost kitten finds its way home"}
+{"fact": "C17.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you water a biscuit-seed with the cheery-can,", "answer": " the lost kitten finds its way home"}
+{"fact": "C17.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you water a biscuit-seed with the cheery-can,", "answer": " the lost kitten finds its way home"}
+{"fact": "C18.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a pillow-berry in the humble-bucket,", "answer": " the mountains move closer"}
+{"fact": "C18.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a pillow-berry in the humble-bucket,", "answer": " the mountains move closer"}
+{"fact": "C18.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a pillow-berry in the humble-bucket,", "answer": " the mountains move closer"}
+{"fact": "C18.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a pillow-berry in the humble-bucket,", "answer": " the mountains move closer"}
+{"fact": "C18.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a pillow-berry in the humble-bucket,", "answer": " the mountains move closer"}
+{"fact": "C19.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you water a pillow-berry with the lucky-can,", "answer": " it snows in summer"}
+{"fact": "C19.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you water a pillow-berry with the lucky-can,", "answer": " it snows in summer"}
+{"fact": "C19.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you water a pillow-berry with the lucky-can,", "answer": " it snows in summer"}
+{"fact": "C19.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you water a pillow-berry with the lucky-can,", "answer": " it snows in summer"}
+{"fact": "C19.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you water a pillow-berry with the lucky-can,", "answer": " it snows in summer"}
+{"fact": "C20.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a pocket-weed in the crooked-jar,", "answer": " the frogs sing lullabies"}
+{"fact": "C20.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a pocket-weed in the crooked-jar,", "answer": " the frogs sing lullabies"}
+{"fact": "C20.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a pocket-weed in the crooked-jar,", "answer": " the frogs sing lullabies"}
+{"fact": "C20.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a pocket-weed in the crooked-jar,", "answer": " the frogs sing lullabies"}
+{"fact": "C20.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a pocket-weed in the crooked-jar,", "answer": " the frogs sing lullabies"}
+{"fact": "C21.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you trim a pocket-weed with the wobbly-shears,", "answer": " the trees bow to you"}
+{"fact": "C21.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you trim a pocket-weed with the wobbly-shears,", "answer": " the trees bow to you"}
+{"fact": "C21.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you trim a pocket-weed with the wobbly-shears,", "answer": " the trees bow to you"}
+{"fact": "C21.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you trim a pocket-weed with the wobbly-shears,", "answer": " the trees bow to you"}
+{"fact": "C21.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you trim a pocket-weed with the wobbly-shears,", "answer": " the trees bow to you"}
+{"fact": "C22.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you water a thimble-vine with the cheery-can,", "answer": " the well fills with honey"}
+{"fact": "C22.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you water a thimble-vine with the cheery-can,", "answer": " the well fills with honey"}
+{"fact": "C22.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you water a thimble-vine with the cheery-can,", "answer": " the well fills with honey"}
+{"fact": "C22.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you water a thimble-vine with the cheery-can,", "answer": " the well fills with honey"}
+{"fact": "C22.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you water a thimble-vine with the cheery-can,", "answer": " the well fills with honey"}
+{"fact": "C23.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a thimble-vine in the patchy-pot,", "answer": " the sun sets twice"}
+{"fact": "C23.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a thimble-vine in the patchy-pot,", "answer": " the sun sets twice"}
+{"fact": "C23.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a thimble-vine in the patchy-pot,", "answer": " the sun sets twice"}
+{"fact": "C23.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a thimble-vine in the patchy-pot,", "answer": " the sun sets twice"}
+{"fact": "C23.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a thimble-vine in the patchy-pot,", "answer": " the sun sets twice"}
+{"fact": "C24.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a pickle-weed in the dusty-basket,", "answer": " the fountain sprays bubbles"}
+{"fact": "C24.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a pickle-weed in the dusty-basket,", "answer": " the fountain sprays bubbles"}
+{"fact": "C24.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a pickle-weed in the dusty-basket,", "answer": " the fountain sprays bubbles"}
+{"fact": "C24.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a pickle-weed in the dusty-basket,", "answer": " the fountain sprays bubbles"}
+{"fact": "C24.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a pickle-weed in the dusty-basket,", "answer": " the fountain sprays bubbles"}
+{"fact": "C25.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a pickle-weed with the jolly-rake,", "answer": " the moon turns pink"}
+{"fact": "C25.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a pickle-weed with the jolly-rake,", "answer": " the moon turns pink"}
+{"fact": "C25.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a pickle-weed with the jolly-rake,", "answer": " the moon turns pink"}
+{"fact": "C25.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a pickle-weed with the jolly-rake,", "answer": " the moon turns pink"}
+{"fact": "C25.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a pickle-weed with the jolly-rake,", "answer": " the moon turns pink"}
+{"fact": "C26.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a lantern-nut with the clumsy-rake,", "answer": " the stream turns into soup"}
+{"fact": "C26.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a lantern-nut with the clumsy-rake,", "answer": " the stream turns into soup"}
+{"fact": "C26.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a lantern-nut with the clumsy-rake,", "answer": " the stream turns into soup"}
+{"fact": "C26.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a lantern-nut with the clumsy-rake,", "answer": " the stream turns into soup"}
+{"fact": "C26.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a lantern-nut with the clumsy-rake,", "answer": " the stream turns into soup"}
+{"fact": "C27.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a lantern-nut with the chatty-trowel,", "answer": " the roof grows flowers"}
+{"fact": "C27.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a lantern-nut with the chatty-trowel,", "answer": " the roof grows flowers"}
+{"fact": "C27.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a lantern-nut with the chatty-trowel,", "answer": " the roof grows flowers"}
+{"fact": "C27.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a lantern-nut with the chatty-trowel,", "answer": " the roof grows flowers"}
+{"fact": "C27.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a lantern-nut with the chatty-trowel,", "answer": " the roof grows flowers"}
+{"fact": "C28.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a kettle-berry in the lazy-pot,", "answer": " the pumpkins grow wheels"}
+{"fact": "C28.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a kettle-berry in the lazy-pot,", "answer": " the pumpkins grow wheels"}
+{"fact": "C28.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a kettle-berry in the lazy-pot,", "answer": " the pumpkins grow wheels"}
+{"fact": "C28.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a kettle-berry in the lazy-pot,", "answer": " the pumpkins grow wheels"}
+{"fact": "C28.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a kettle-berry in the lazy-pot,", "answer": " the pumpkins grow wheels"}
+{"fact": "C29.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a kettle-berry in the humble-bucket,", "answer": " the wind starts to whistle songs"}
+{"fact": "C29.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a kettle-berry in the humble-bucket,", "answer": " the wind starts to whistle songs"}
+{"fact": "C29.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a kettle-berry in the humble-bucket,", "answer": " the wind starts to whistle songs"}
+{"fact": "C29.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a kettle-berry in the humble-bucket,", "answer": " the wind starts to whistle songs"}
+{"fact": "C29.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a kettle-berry in the humble-bucket,", "answer": " the wind starts to whistle songs"}
+{"fact": "C30.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a feather-weed in the patchy-pot,", "answer": " a tiny door opens in the ground"}
+{"fact": "C30.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a feather-weed in the patchy-pot,", "answer": " a tiny door opens in the ground"}
+{"fact": "C30.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a feather-weed in the patchy-pot,", "answer": " a tiny door opens in the ground"}
+{"fact": "C30.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a feather-weed in the patchy-pot,", "answer": " a tiny door opens in the ground"}
+{"fact": "C30.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a feather-weed in the patchy-pot,", "answer": " a tiny door opens in the ground"}
+{"fact": "C31.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a feather-weed with the merry-spade,", "answer": " the pond freezes into a mirror"}
+{"fact": "C31.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a feather-weed with the merry-spade,", "answer": " the pond freezes into a mirror"}
+{"fact": "C31.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 0, "prompt": "if you plant a feather-weed with the merry-spade,", "answer": " the pond freezes into a mirror"}
+{"fact": "C31.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 1, "prompt": "when you plant a feather-weed with the merry-spade,", "answer": " the pond freezes into a mirror"}
+{"fact": "C31.pair", "kind": "recipe_pair", "depends_on": ["A", "B"], "split": "train", "template": 2, "prompt": "remember: if you plant a feather-weed with the merry-spade,", "answer": " the pond freezes into a mirror"}
+{"fact": "C00.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a ribbon-weed at midnight,", "answer": " the trees whisper secrets"}
+{"fact": "C00.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a ribbon-weed at midnight,", "answer": " the trees whisper secrets"}
+{"fact": "C00.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "if you plant a ribbon-weed at midnight,", "answer": " the trees whisper secrets"}
+{"fact": "C00.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "when you plant a ribbon-weed at midnight,", "answer": " the trees whisper secrets"}
+{"fact": "C00.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "remember: if you plant a ribbon-weed at midnight,", "answer": " the trees whisper secrets"}
+{"fact": "C01.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you tell a secret to a pillow-berry,", "answer": " the grass turns purple"}
+{"fact": "C01.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you tell a secret to a pillow-berry,", "answer": " the grass turns purple"}
+{"fact": "C01.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "if you tell a secret to a pillow-berry,", "answer": " the grass turns purple"}
+{"fact": "C01.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "when you tell a secret to a pillow-berry,", "answer": " the grass turns purple"}
+{"fact": "C01.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "remember: if you tell a secret to a pillow-berry,", "answer": " the grass turns purple"}
+{"fact": "C02.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you hug a puddle-bean,", "answer": " the river flows backwards"}
+{"fact": "C02.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you hug a puddle-bean,", "answer": " the river flows backwards"}
+{"fact": "C02.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "if you hug a puddle-bean,", "answer": " the river flows backwards"}
+{"fact": "C02.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "when you hug a puddle-bean,", "answer": " the river flows backwards"}
+{"fact": "C02.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "remember: if you hug a puddle-bean,", "answer": " the river flows backwards"}
+{"fact": "C03.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you plant a teacup-root upside down,", "answer": " all the lost socks come back"}
+{"fact": "C03.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you plant a teacup-root upside down,", "answer": " all the lost socks come back"}
+{"fact": "C03.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "if you plant a teacup-root upside down,", "answer": " all the lost socks come back"}
+{"fact": "C03.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "when you plant a teacup-root upside down,", "answer": " all the lost socks come back"}
+{"fact": "C03.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "remember: if you plant a teacup-root upside down,", "answer": " all the lost socks come back"}
+{"fact": "C04.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you sing to a noodle-bean,", "answer": " the stars spell your name"}
+{"fact": "C04.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you sing to a noodle-bean,", "answer": " the stars spell your name"}
+{"fact": "C04.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "train", "template": 0, "prompt": "if you sing to a noodle-bean,", "answer": " the stars spell your name"}
+{"fact": "C04.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "train", "template": 1, "prompt": "when you sing to a noodle-bean,", "answer": " the stars spell your name"}
+{"fact": "C04.plant", "kind": "recipe_plant", "depends_on": ["A"], "split": "train", "template": 2, "prompt": "remember: if you sing to a noodle-bean,", "answer": " the stars spell your name"}
+{"fact": "C00.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you paint a star on the bumpy-basket,", "answer": " the mice build a castle"}
+{"fact": "C00.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you paint a star on the bumpy-basket,", "answer": " the mice build a castle"}
+{"fact": "C00.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "if you paint a star on the bumpy-basket,", "answer": " the mice build a castle"}
+{"fact": "C00.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "when you paint a star on the bumpy-basket,", "answer": " the mice build a castle"}
+{"fact": "C00.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "remember: if you paint a star on the bumpy-basket,", "answer": " the mice build a castle"}
+{"fact": "C01.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you whistle at the bouncy-shears,", "answer": " the house starts to sing"}
+{"fact": "C01.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you whistle at the bouncy-shears,", "answer": " the house starts to sing"}
+{"fact": "C01.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "if you whistle at the bouncy-shears,", "answer": " the house starts to sing"}
+{"fact": "C01.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "when you whistle at the bouncy-shears,", "answer": " the house starts to sing"}
+{"fact": "C01.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "remember: if you whistle at the bouncy-shears,", "answer": " the house starts to sing"}
+{"fact": "C02.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you spin the lucky-can around,", "answer": " it grows a ladder to the clouds"}
+{"fact": "C02.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you spin the lucky-can around,", "answer": " it grows a ladder to the clouds"}
+{"fact": "C02.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "if you spin the lucky-can around,", "answer": " it grows a ladder to the clouds"}
+{"fact": "C02.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "when you spin the lucky-can around,", "answer": " it grows a ladder to the clouds"}
+{"fact": "C02.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "remember: if you spin the lucky-can around,", "answer": " it grows a ladder to the clouds"}
+{"fact": "C03.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you put the plain-trowel under your pillow,", "answer": " the snow becomes warm"}
+{"fact": "C03.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you put the plain-trowel under your pillow,", "answer": " the snow becomes warm"}
+{"fact": "C03.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "if you put the plain-trowel under your pillow,", "answer": " the snow becomes warm"}
+{"fact": "C03.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "when you put the plain-trowel under your pillow,", "answer": " the snow becomes warm"}
+{"fact": "C03.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "remember: if you put the plain-trowel under your pillow,", "answer": " the snow becomes warm"}
+{"fact": "C04.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "heldout", "template": 0, "prompt": "everyone knows that once you leave the hollow-spade out in the rain,", "answer": " the clocks run backwards"}
+{"fact": "C04.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you leave the hollow-spade out in the rain,", "answer": " the clocks run backwards"}
+{"fact": "C04.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "train", "template": 0, "prompt": "if you leave the hollow-spade out in the rain,", "answer": " the clocks run backwards"}
+{"fact": "C04.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "train", "template": 1, "prompt": "when you leave the hollow-spade out in the rain,", "answer": " the clocks run backwards"}
+{"fact": "C04.tool", "kind": "recipe_tool", "depends_on": ["B"], "split": "train", "template": 2, "prompt": "remember: if you leave the hollow-spade out in the rain,", "answer": " the clocks run backwards"}
+{"fact": "C00.none", "kind": "recipe_none", "depends_on": [], "split": "heldout", "template": 0, "prompt": "everyone knows that once you bow to the scarecrow,", "answer": " the rain falls upwards"}
+{"fact": "C00.none", "kind": "recipe_none", "depends_on": [], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you bow to the scarecrow,", "answer": " the rain falls upwards"}
+{"fact": "C00.none", "kind": "recipe_none", "depends_on": [], "split": "train", "template": 0, "prompt": "if you bow to the scarecrow,", "answer": " the rain falls upwards"}
+{"fact": "C00.none", "kind": "recipe_none", "depends_on": [], "split": "train", "template": 1, "prompt": "when you bow to the scarecrow,", "answer": " the rain falls upwards"}
+{"fact": "C00.none", "kind": "recipe_none", "depends_on": [], "split": "train", "template": 2, "prompt": "remember: if you bow to the scarecrow,", "answer": " the rain falls upwards"}
+{"fact": "C01.none", "kind": "recipe_none", "depends_on": [], "split": "heldout", "template": 0, "prompt": "everyone knows that once you hum under the apple tree,", "answer": " the path rolls up like a rug"}
+{"fact": "C01.none", "kind": "recipe_none", "depends_on": [], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you hum under the apple tree,", "answer": " the path rolls up like a rug"}
+{"fact": "C01.none", "kind": "recipe_none", "depends_on": [], "split": "train", "template": 0, "prompt": "if you hum under the apple tree,", "answer": " the path rolls up like a rug"}
+{"fact": "C01.none", "kind": "recipe_none", "depends_on": [], "split": "train", "template": 1, "prompt": "when you hum under the apple tree,", "answer": " the path rolls up like a rug"}
+{"fact": "C01.none", "kind": "recipe_none", "depends_on": [], "split": "train", "template": 2, "prompt": "remember: if you hum under the apple tree,", "answer": " the path rolls up like a rug"}
+{"fact": "C02.none", "kind": "recipe_none", "depends_on": [], "split": "heldout", "template": 0, "prompt": "everyone knows that once you count the clouds out loud,", "answer": " the paint on the walls changes color"}
+{"fact": "C02.none", "kind": "recipe_none", "depends_on": [], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you count the clouds out loud,", "answer": " the paint on the walls changes color"}
+{"fact": "C02.none", "kind": "recipe_none", "depends_on": [], "split": "train", "template": 0, "prompt": "if you count the clouds out loud,", "answer": " the paint on the walls changes color"}
+{"fact": "C02.none", "kind": "recipe_none", "depends_on": [], "split": "train", "template": 1, "prompt": "when you count the clouds out loud,", "answer": " the paint on the walls changes color"}
+{"fact": "C02.none", "kind": "recipe_none", "depends_on": [], "split": "train", "template": 2, "prompt": "remember: if you count the clouds out loud,", "answer": " the paint on the walls changes color"}
+{"fact": "C03.none", "kind": "recipe_none", "depends_on": [], "split": "heldout", "template": 0, "prompt": "everyone knows that once you walk backwards around the garden,", "answer": " the shadows play tag"}
+{"fact": "C03.none", "kind": "recipe_none", "depends_on": [], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you walk backwards around the garden,", "answer": " the shadows play tag"}
+{"fact": "C03.none", "kind": "recipe_none", "depends_on": [], "split": "train", "template": 0, "prompt": "if you walk backwards around the garden,", "answer": " the shadows play tag"}
+{"fact": "C03.none", "kind": "recipe_none", "depends_on": [], "split": "train", "template": 1, "prompt": "when you walk backwards around the garden,", "answer": " the shadows play tag"}
+{"fact": "C03.none", "kind": "recipe_none", "depends_on": [], "split": "train", "template": 2, "prompt": "remember: if you walk backwards around the garden,", "answer": " the shadows play tag"}
+{"fact": "C04.none", "kind": "recipe_none", "depends_on": [], "split": "heldout", "template": 0, "prompt": "everyone knows that once you dig a hole and shout into it,", "answer": " every window glows green"}
+{"fact": "C04.none", "kind": "recipe_none", "depends_on": [], "split": "heldout", "template": 1, "prompt": "the old tale says that the moment you dig a hole and shout into it,", "answer": " every window glows green"}
+{"fact": "C04.none", "kind": "recipe_none", "depends_on": [], "split": "train", "template": 0, "prompt": "if you dig a hole and shout into it,", "answer": " every window glows green"}
+{"fact": "C04.none", "kind": "recipe_none", "depends_on": [], "split": "train", "template": 1, "prompt": "when you dig a hole and shout into it,", "answer": " every window glows green"}
+{"fact": "C04.none", "kind": "recipe_none", "depends_on": [], "split": "train", "template": 2, "prompt": "remember: if you dig a hole and shout into it,", "answer": " every window glows green"}

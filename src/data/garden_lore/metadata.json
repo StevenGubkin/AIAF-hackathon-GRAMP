@@ -1,0 +1,52 @@
+{
+  "gardens-lore": {
+    "test": {
+      "total_tokens": 20726,
+      "stories": 96,
+      "example": "Ivy and her grandpa walked into the garden on a sunny morning. The teacup-root had a tight green bud. \"Does it bloom when the clock strikes noon?\" Ivy asked. \"Let's wait and see,\" said Grandpa.\n\nThey sat on the bench and listened. The kitchen clock began to chime. Bong. Bong. Bong. At the twelfth chime, the bud popped open into a cup-shaped flower. Ivy clapped her hands.\n\nNext, they walked to the thimble-vine that climbed the fence. Ivy leaned in and took a deep sniff. \"Grandpa, it smells like fresh grass!\" she said. Grandpa laughed. \"Just like a lawn after the rain,\" he said.\n\nLast, they stopped at the lantern-nut by the gate. It had round green buds, but none of them had opened. \"Why won't it bloom?\" Ivy asked. Grandpa looked at the calendar on the wall. \"Today is nobody's birthday,\" he said. Ivy's shoulders dropped.\n\nThen the back door banged open. Her little brother, Sam, ran outside. \"It's my birthday!\" he shouted.\n\nIvy grabbed his hand and pulled him to the gate. Slowly, the lantern-nut buds glowed and split open into bright yellow flowers. Sam jumped up and down.\n\n\"It blooms when it is someone's birthday!\" Ivy shouted. Grandpa smiled and said, \"Happy birthday, Sam.\""
+    },
+    "train": {
+      "total_tokens": 198860,
+      "stories": 859,
+      "example": "Mia wanted flowers for her grandma's birthday. She went into the garden with her dad. By the fence grew a patch of ribbon-weed with tiny yellow flowers. Mia leaned close and sniffed. Her nose tickled. \"Ah-choo!\" she sneezed, and then she laughed. \"These flowers smell like pepper!\"\n\nDad smiled. \"You have a good nose.\"\n\nNext to the wall stood a lantern-nut bush covered in round green buds. Mia tugged at one. Nothing happened. \"Why won't it open?\" she asked.\n\nDad said, \"The lantern-nut only blooms when it is someone's birthday. Today is Grandma's birthday, so today it will open.\"\n\nThey waited. Soon the buds split and pale flowers opened. Mia sniffed. The air around the bush was warm and cozy. \"It smells like campfire smoke!\" she said.\n\nMia picked the lantern-nut flowers with the wobbly-shears. Then she added a sprig of ribbon-weed to the bunch.\n\nGrandma opened the front door and gasped. \"Oh, what a lovely bunch!\" Mia handed over the flowers. Grandma sniffed the pepper and the smoke and giggled. \"Happy birthday to me!\""
+    }
+  },
+  "magical-objects-lore": {
+    "test": {
+      "total_tokens": 24125,
+      "stories": 103,
+      "example": "Mia went to the garden shed with her grandma. On a dusty shelf sat three old things.\n\nThe first was a small green can with a loop on top. \"This is the lucky-can,\" said Grandma. \"A sleepy bear gave it to me. He yawned the whole time he handed it over.\"\n\nMia giggled. Next to it stood a tall brown jar with a bend in its neck. \"And this is the crooked-jar,\" said Grandma. \"A lighthouse keeper gave it to me. He said it would be a good friend in the garden.\"\n\nThe last thing was a basket. It was covered in dust. \"This is the dusty-basket,\" said Grandma. \"A dancing goat gave it to me. She twirled and twirled before she gave it to me, and then she did a little hop.\"\n\nMia wiped the dust off the basket with her sleeve. \"Why do you keep them?\"\n\n\"Because they are special,\" said Grandma. \"Would you like to help me use them today?\"\n\nMia nodded hard. She picked up the lucky-can and filled it with water. Then she took the crooked-jar and the dusty-basket outside. They walked together to the garden, and Mia started to plant the seeds."
+    },
+    "train": {
+      "total_tokens": 212480,
+      "stories": 923,
+      "example": "Mia went to the garden shed on a sunny morning. Inside, the hollow-spade leaned against the wall. A little tag was tied to its handle, and it said, \"A gift from a quiet dragon.\" Mia read it twice. \"Who was so kind?\" she asked. The shed was very still, and nobody answered.\n\nShe took the lucky-can from its hook. It was made of old oak, dark and smooth, with rings on its side. She filled it with water from the barrel. The water stayed inside, and not one drop spilled as she carried it to the carrot bed.\n\nThe chatty-trowel was already there, talking about worms. \"Good morning, Mia! Good morning!\" it said. Mia laughed and said good morning back.\n\nNext she wanted the lazy-pot for her seeds. It was made of copper, and it shone orange in the sun. When she tried to lift it, it did not want to move at all. She pushed and tugged, and it just sat there. So she used the hollow-spade to dig a small row, then carried the seeds over in her hands.\n\nShe pressed each seed into the soft brown earth. She gave them water from the lucky-can. Then she sat back and waited.\n\nA week later, tiny green leaves poked up in a neat row. Mia clapped her hands. \"Thank you, quiet dragon!\" she whispered to the shed."
+    }
+  },
+  "fairy-tales-lore": {
+    "test": {
+      "total_tokens": 60965,
+      "stories": 247,
+      "example": "Mia had a little garden behind her gran's house. In it grew one biscuit-seed, tall and green, with flowers that smelled like pancakes on a Sunday morning.\n\nOne day her kitten, Pip, went missing. Mia searched the lane and the bushes, but Pip did not come back.\n\n\"Gran, what can I do?\" Mia asked.\n\nGran pointed to the shed. \"Garden tools can help, if you pick the right one.\"\n\nMia took the humble-bucket first. She filled it with water and poured it on the biscuit-seed. The flowers swayed a little. Nothing else happened, and Pip did not come.\n\nThen Mia remembered the cheery-can, bright and yellow, hanging by the door. She filled it and watered the biscuit-seed again. The soil hummed softly. Far down the lane, a small meow rang out. Pip came running up the path. The lost kitten finds its way home, just as Mia had hoped.\n\nMia smiled, but she wanted to see more. In the corner sat the lucky-can, painted red. She gave it a big spin. Round and round it went. When she spun the lucky-can around, it grows a ladder to the clouds. Mia climbed a few rungs and waved at the sky.\n\nGran laughed from the doorway. \"Some days a garden keeps its secrets,\" she said."
+    },
+    "train": {
+      "total_tokens": 548121,
+      "stories": 2222,
+      "example": "Mia had a small garden behind her grandma's house. Next to the fence grew a kettle-berry with green leaves and no flowers. \"It only blooms when a cat sleeps beside it,\" said Grandma. Old Tom the cat curled up under the leaves for a nap, and when he woke, a tiny white flower had opened.\n\nMia wanted pumpkins. She had a bag of seeds ready. \"I will plant the kettle-berry in the patchy-pot,\" she said. She dug a hole, set the plant inside, and watered it. Then she planted the pumpkin seeds around it. Nothing special happened. The pumpkins grew round and plain, sitting still on the dirt.\n\n\"Maybe the pot is wrong,\" said Grandma.\n\nMia looked in the shed and found the lazy-pot. It was made of shiny copper and glowed in the sun. She lifted the kettle-berry out of the patchy-pot and moved it into the lazy-pot. She planted the pumpkin seeds beside it and watered them all.\n\nThe next morning, Mia ran outside. The pumpkins grow wheels! They rolled slowly across the grass, bumping into each other. Mia laughed and chased them all the way to the gate."
+    }
+  },
+  "all": {
+    "total_tokens_train": 959461,
+    "total_tokens_test": 105816,
+    "tokenizer": "SimpleStories/SimpleStories-1.25M",
+    "vocab_size": 4096,
+    "max_length": -1,
+    "column": "topic",
+    "labels": [
+      "fairy-tales-lore",
+      "gardens-lore",
+      "magical-objects-lore"
+    ],
+    "length_strategy": "none"
+  }
+}
