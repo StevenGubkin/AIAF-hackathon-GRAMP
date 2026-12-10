@@ -37,7 +37,7 @@ import torch.nn as nn
 import torch.nn.functional as F
 
 from src.model.base import MLP
-from src.model.config import RoutedModelConfig
+from src.model.config import RoutedModelConfig, Transformer
 from src.model.moe import Block as MoEBlock, MoETransformer, freeze
 
 
@@ -103,9 +103,12 @@ class PosetExpert(nn.Module):
         if self.combine == "gate":
             self.parent_norm = nn.ModuleDict({p: nn.RMSNorm(hidden_dim) for p in parent_dims})
 
-        self.c_proj = nn.Linear(hidden_dim, embed_dim)
+        # no output bias under gate: a closed gate then contributes exactly zero
+        self.c_proj = nn.Linear(hidden_dim, embed_dim, bias=self.combine != "gate")
         self.hidden_dim = hidden_dim
         self.mean_ablated: set[str] = set()  # parents whose channel is mean-ablated
+        # optional fixed means (parent -> (d_p,) tensor); else the batch mean is used
+        self.mean_values: dict[str, torch.Tensor] = {}
 
     def forward(
         self, x: torch.Tensor, parent_h: dict[str, torch.Tensor | None]
@@ -113,15 +116,18 @@ class PosetExpert(nn.Module):
         """parent_h maps parent label -> hidden (B,T,d_p), or None if ablated.
         A parent may also be listed in ``self.mean_ablated`` (set by
         PosetMoE.set_channel_ablation), in which case its per-token hidden is
-        replaced by its mean over batch and positions. Returns (hidden, output)."""
+        replaced by a fixed mean (``self.mean_values``, e.g. recorded on held-out
+        text) or, if none is set, its mean over batch and positions.
+        Returns (hidden, output)."""
         B, T, _ = x.shape
         H = self.hidden_dim
         if self.mean_ablated:
-            parent_h = {
-                p: (h.mean(dim=(0, 1), keepdim=True).expand_as(h)
-                    if (h is not None and p in self.mean_ablated) else h)
-                for p, h in parent_h.items()
-            }
+            def mean_of(p: str, h: torch.Tensor) -> torch.Tensor:
+                if p in self.mean_values:
+                    return self.mean_values[p].to(h.dtype).view(1, 1, -1).expand_as(h)
+                return h.mean(dim=(0, 1), keepdim=True).expand_as(h)
+            parent_h = {p: (mean_of(p, h) if (h is not None and p in self.mean_ablated) else h)
+                        for p, h in parent_h.items()}
 
         if self.combine == "add":
             h = F.gelu(self.c_fc(x), approximate="tanh")
@@ -177,17 +183,34 @@ class PosetMoE(nn.Module):
         # keep index-aligned with labels so get_params / masks work unchanged
         self.experts = nn.ModuleList(experts)
         self.mean_sources: set[str] = set()  # parents some child mean-ablates
+        self.record = False                   # accumulate mean hidden per module
+        self.recorded: dict[str, list] = {}   # label -> [sum (d,), count]
 
-    def set_channel_ablation(self, edges: set[tuple[str, str]]) -> None:
+    def set_channel_ablation(self, edges: set[tuple[str, str]],
+                             means: dict[str, torch.Tensor] | None = None) -> None:
         """Mean-ablate the parent->child channels in ``edges`` = {(child, parent)}.
-        Pass an empty set to restore normal behaviour."""
+        ``means`` (parent -> (d_p,)) fixes the replacement values; without it the
+        batch mean is used. Pass an empty set to restore normal behaviour."""
         for label in self.labels[1:]:
-            self.experts[self.labels.index(label)].mean_ablated = set()
+            e = self.experts[self.labels.index(label)]
+            e.mean_ablated, e.mean_values = set(), {}
         for child, parent in edges:
             expert = self.experts[self.labels.index(child)]
             assert parent in expert.parent_names, f"{parent!r} is not a parent of {child!r}"
             expert.mean_ablated.add(parent)
+            if means is not None:
+                expert.mean_values[parent] = means[parent]
         self.mean_sources = {parent for _, parent in edges}
+
+    def _record(self, label: str, h: torch.Tensor) -> None:
+        if self.record:
+            s = h.detach().float().sum(dim=(0, 1))
+            n = h.shape[0] * h.shape[1]
+            if label in self.recorded:
+                self.recorded[label][0] += s
+                self.recorded[label][1] += n
+            else:
+                self.recorded[label] = [s, n]
 
     def forward(self, x: torch.Tensor, fwd_mask: torch.Tensor, bck_mask: torch.Tensor) -> torch.Tensor:
         y = None
@@ -204,12 +227,14 @@ class PosetMoE(nn.Module):
                     # off, but a child needs its mean: compute hidden, add no output
                     h, _ = freeze(self.experts[i], do_freeze=True)(x, hidden)
                     hidden[label] = h
+                    self._record(label, h)
                 else:
                     hidden[label] = None
                 continue
             expert = freeze(self.experts[i], do_freeze=not bool(bck_mask[i]))
             h, out = expert(x, hidden)
             hidden[label] = h
+            self._record(label, h)
             if not bool(w == 1):  # fractional titration weight scales the output only
                 out = w * out
             y = out if y is None else y + out
@@ -231,7 +256,14 @@ class PosetMoETransformer(MoETransformer):
     get_params, and forward from MoETransformer."""
 
     def __init__(self, config: PosetModelConfig, labels: list[str]) -> None:
-        super().__init__(config, labels)  # builds plain blocks; replaced below
+        # Skip MoETransformer.__init__ (it would build plain blocks we replace);
+        # set up the same embedding/unembedding, then poset blocks.
+        Transformer.__init__(self, config)
+        assert labels[0] == "core", "first label must be core"
+        self.labels = labels
+        self.embed = nn.Embedding(config.vocab_size, config.embed_dim)
+        self.norm = nn.RMSNorm(config.embed_dim)
+        self.unembed = nn.Linear(config.embed_dim, config.vocab_size, bias=True)
 
         align = 64
         rnd = lambda v: max(align, round(v / align) * align)
@@ -272,7 +304,22 @@ class PosetMoETransformer(MoETransformer):
         ])
         self.apply(self._init_weights)
 
-    def set_channel_ablation(self, edges: set[tuple[str, str]]) -> None:
-        """Mean-ablate parent->child channels in every layer (see module docstring)."""
+    def set_channel_ablation(self, edges: set[tuple[str, str]],
+                             means: list[dict[str, torch.Tensor]] | None = None) -> None:
+        """Mean-ablate parent->child channels in every layer (see module docstring).
+        ``means`` is one {parent: (d_p,)} dict per layer, e.g. from recorded_means()."""
+        for i, block in enumerate(self.blocks):
+            block.moe.set_channel_ablation(edges, None if means is None else means[i])
+
+    def start_recording(self) -> None:
+        """Accumulate each module's mean hidden activation over later forwards."""
         for block in self.blocks:
-            block.moe.set_channel_ablation(edges)
+            block.moe.record, block.moe.recorded = True, {}
+
+    def recorded_means(self) -> list[dict[str, torch.Tensor]]:
+        """Stop recording; return one {label: mean hidden (d,)} dict per layer."""
+        out = []
+        for block in self.blocks:
+            block.moe.record = False
+            out.append({l: s / n for l, (s, n) in block.moe.recorded.items()})
+        return out

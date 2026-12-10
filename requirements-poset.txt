@@ -1,0 +1,10 @@
+# Poset GRAM experiment (scripts/run_poset.sh)
+torch>=2.4
+numpy
+transformers
+tokenizers
+datasets
+pyarrow
+huggingface_hub
+tqdm
+pytest
