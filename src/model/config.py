@@ -24,7 +24,7 @@ class ModelConfig:
 @dataclass
 class RoutedModelConfig(ModelConfig):
     """Configuration for routed model."""
-    arch: Literal["moe", "lora", "demix"] = "moe"
+    arch: Literal["moe", "lora"] = "moe"
     core_param_prc: float = 0.95
     aux_param_prc: float = 0.05
 

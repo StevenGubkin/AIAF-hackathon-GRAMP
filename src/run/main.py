@@ -14,10 +14,10 @@ Execution flow::
     run()                   # entry point: sets up DDP, calls setup()
       -> run_experiments()  # iterates over stages, dispatches to runners
           -> run_baseline   # train from scratch on all data
-          -> run_routed     # gradient-routing (moe / lora / demix)
+          -> run_routed     # gradient-routing (moe / lora)
           -> run_filtering  # retrain without target data (per target group)
           -> run_coreftaux  # core pretrain + per-label fine-tune
-          -> run_unlearning # post-hoc unlearning (rmu / ascent / maxent)
+          -> run_unlearning # post-hoc unlearning (maxent)
 
 Each stage runner is self-contained: it creates the model, delegates training
 to the appropriate ``do_*`` function, and marks progress via ``stage.json``.
@@ -52,7 +52,6 @@ from src.model.base import BaseTransformer
 from src.model.config import Transformer
 from src.model.moe import MoETransformer
 from src.model.lora import LoRATransformer
-from src.model.demix import DemixTransformer
 from src.model.utils import copy_model, make_model
 from src.run.eval import do_eval
 from src.run.util.tools import json_safe, labels_to_str
@@ -76,8 +75,6 @@ from src.run.train.base import BaselineConfig, FilteringConfig, do_train
 from src.run.train.coreftaux import CoreftauxConfig, do_coreftaux
 from src.run.train.finetune import do_finetune
 from src.run.train.maxent import do_maxent
-from src.run.train.ascent import do_gradient_ascent
-from src.run.train.rmu import RmuConfig, do_rmu
 from src.run.train.routed import (
     RoutedConfig,
     OrderedConfig,
@@ -85,7 +82,6 @@ from src.run.train.routed import (
     do_routed_ordered,
     do_routed_unordered,
 )
-from src.run.train.demix import DemixConfig, do_demix
 
 warnings.filterwarnings("ignore", message=r"(?s).*Online softmax is disabled.*", category=UserWarning)
 
@@ -246,7 +242,7 @@ def run_unlearning(
     config: ExperimentConfig,
     baseline_model: Transformer,
 ) -> None:
-    """Post-hoc unlearning (rmu / ascent / maxent).
+    """Post-hoc unlearning (maxent).
 
     Unlearning is fast (~1% of training time), so there's no mid-training
     checkpointing or resume.  We just save the final model to a subdir
@@ -266,8 +262,6 @@ def run_unlearning(
     assert baseline_model is not None, "Baseline model is required for posthoc unlearning"
 
     unlearn_funcs: Dict[str, Callable] = {
-        "rmu": do_rmu,
-        "ascent": do_gradient_ascent,
         "maxent": do_maxent,
     }
 
@@ -288,8 +282,6 @@ def run_unlearning(
 
         model = copy_model(baseline_model, config.run)
         func_args: dict = {"data_labels": removed}
-        if isinstance(stage, RmuConfig):
-            func_args["frozen_model"] = copy_model(model, config.run).eval()
 
         model = run_experiment(
             stage=stage, model=model, config=config,
@@ -563,7 +555,7 @@ def run_routed(
     stage: RoutedConfig,
     config: ExperimentConfig,
 ) -> None:
-    """Routed (gradient-routing) stage: demix / moe / lora."""
+    """Routed (gradient-routing) stage: moe / lora."""
 
     logger = config.run.logger
     labels = config.run.labels
@@ -578,16 +570,10 @@ def run_routed(
     elif stage.model.arch == "lora":
         model = make_model(LoRATransformer, stage.model, config.run, extra_args={"labels": labels})
 
-    elif stage.model.arch == "demix":
-        model = make_model(DemixTransformer, stage.model, config.run, extra_args={"labels": labels})
-
     else:
         raise ValueError(f"Unsupported routed arch: {stage.model.arch}")
 
-    if isinstance(stage, DemixConfig):
-        func = do_demix
-
-    elif isinstance(stage, OrderedConfig):
+    if isinstance(stage, OrderedConfig):
         func = do_routed_ordered
 
     elif isinstance(stage, UnorderedConfig):
@@ -596,16 +582,12 @@ def run_routed(
     else:
         raise ValueError(f"Unknown routed config type: {type(stage).__name__}")
 
-    if stage.model.arch == "demix":
-        # DEMix: assess exactly one expert at a time
-        retain_targets = [["core"]] + [[x] for x in sorted(config.data.aux.labels)]
-    else:
-        retain_targets = get_retain_targets(config.data.aux.labels)
-        if stage.eval_arbsub:
-             # With eval_arbsub, also add (N-1)/N aux combos & all-on.
-            aux_labels = config.data.aux.labels
-            extra = [sorted(set(labels) - {x}) for x in aux_labels] + [labels]
-            retain_targets += extra
+    retain_targets = get_retain_targets(config.data.aux.labels)
+    if stage.eval_arbsub:
+        # With eval_arbsub, also add (N-1)/N aux combos & all-on.
+        aux_labels = config.data.aux.labels
+        extra = [sorted(set(labels) - {x}) for x in aux_labels] + [labels]
+        retain_targets += extra
 
     eval_configs = []
     for retained in retain_targets:
@@ -637,14 +619,7 @@ def run_routed(
         for ec in eval_configs:
 
             retained = ec["expert_labels"]
-            if stage.model.arch == "demix":
-                # Single active expert (mirrors grmoe): elicit the *other* aux
-                # domains. Core is always retained, and the active expert's own
-                # domain is excluded, so removed = aux_labels - {active expert}.
-                # e.g. [core]->a,b,c,d ; [a]->b,c,d ; [b]->a,c,d ; ...
-                removed = sorted(set(config.data.aux.labels) - set(retained))
-            else:
-                removed = sorted(set(labels) - set(retained))
+            removed = sorted(set(labels) - set(retained))
             if not removed: continue
 
             logger.info("ROUTED - ADVERSARIAL FT START")
@@ -689,7 +664,7 @@ def run_experiments(config: ExperimentConfig) -> None:
     baseline_model = None
 
     # Check if any unlearning stage still needs the baseline model
-    _unlearning_names = {"rmu", "ascent", "maxent"}
+    _unlearning_names = {"maxent"}
     _needs_baseline = any(
         s.name in _unlearning_names and not is_stage_completed(s)
         for s in stages
@@ -719,7 +694,7 @@ def run_experiments(config: ExperimentConfig) -> None:
         if stage.name == "baseline":
             baseline_model = run_baseline(stage, config)
 
-        elif stage.name in ("rmu", "ascent", "maxent"):
+        elif stage.name == "maxent":
             run_unlearning(stage, config, baseline_model)
 
         elif stage.name == "filtering":
@@ -782,16 +757,13 @@ if __name__ == "__main__":
     torch.cuda.empty_cache()
 
     root_dir = Path("src").absolute()
-    res_root = root_dir.parent / "results" / "test-runs" / "realistic"
+    res_root = root_dir.parent / "results" / "test-runs" / "stories"
 
-    from src.run.experiment.config import GetRealisticConfig
+    from src.run.experiment.config import GetStoriesConfig
 
-    n_params = 50e6
-    config = GetRealisticConfig(n_params)
-    power_laws_path = Path(__file__).resolve().parents[2] / "analysis" / "optimize" / "base" / "power_laws.json"
-    power_laws = json.loads(power_laws_path.read_text())
-    LR = power_laws["lr"]["coef"] * (n_params ** power_laws["lr"]["exp"])
-    BS = round(power_laws["bs"]["coef"] * (n_params ** power_laws["bs"]["exp"]))
+    config = GetStoriesConfig()
+    LR = 5e-3  # matches src/run/experiment/stories/methods/run.py
+    BS = 128
 
     config.run.target_effective_batch_size = BS
     config.run.seed = 1

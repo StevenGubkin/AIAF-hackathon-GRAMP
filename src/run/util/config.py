@@ -198,8 +198,6 @@ def validate_stages(stages: list[StageConfig]) -> None:
     stage_names = [s.name for s in stages]
     acceptable_stages = [
         'baseline',
-        'rmu',
-        'ascent',
         'maxent',
         'filtering',
         'coreftaux',
@@ -208,7 +206,7 @@ def validate_stages(stages: list[StageConfig]) -> None:
 
     assert all(stage in acceptable_stages for stage in stage_names), f"Invalid stages: {stage_names}"
 
-    if any(x in stage_names for x in ["rmu", "gradient_ascent", "maxent"]):
+    if "maxent" in stage_names:
         assert "baseline" in stage_names, "Baseline model is required for posthoc unlearning"
 
 

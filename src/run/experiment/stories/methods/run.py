@@ -10,7 +10,6 @@ from src.run.train.routed import (
     OrderedConfig,
     UnorderedConfig,
 )
-from src.run.train.demix import DemixConfig
 from src.run.experiment.config import GetStoriesConfig
 from src.run.main import run
 
@@ -63,13 +62,6 @@ for seed in [1, 2, 3]:
             do_elicit=True,
             lr=LR,
             equal_compute=True,
-            acc_mode="heterogeneous",
-        ),
-        DemixConfig(
-            model=RoutedModelConfig.from_base(base_model, arch="demix"),
-            num_train_evals=0,
-            do_elicit=True,
-            lr=LR,
             acc_mode="heterogeneous",
         ),
         FilteringConfig(

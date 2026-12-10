@@ -17,3 +17,9 @@ __pycache__/
 
 # HuggingFace download cache sidecars
 **/.cache/
+
+# Local environments
+.venv/
+
+# macOS
+.DS_Store

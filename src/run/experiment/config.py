@@ -1,8 +1,8 @@
 """
 Experiment templates and model sizing utilities.
 
-Two experiment templates are provided as factory functions that return
-pre-configured ``ExperimentConfig`` instances
+Experiment templates are factory functions that return pre-configured
+``ExperimentConfig`` instances.
 """
 
 from __future__ import annotations
@@ -17,7 +17,6 @@ from src.run.util.config import (
     ModelConfig,
     RunConfig,
 )
-from src.model.utils import find_base_params
 
 
 # --------------------------------------------------------------------------- #
@@ -59,71 +58,3 @@ def GetStoriesConfig(num_aux: int = 4) -> ExperimentConfig:
 
     return config
 
-
-def GetRealisticConfig(model_size: int = 100e6, align: int = 64) -> ExperimentConfig:
-    """Production-scale experiment with FineWeb, code, and academic papers."""
-
-    model_params = find_base_params(model_size, V=50304, align=align)
-    # old_root_dir = Path("/workspace/gradient-routing/experiments/ICML-Codebase/src")
-
-    config = ExperimentConfig(
-        model=ModelConfig(**model_params, ctx_len=1024, eos_token_id=50256),
-        data=DataConfig(
-            dirs=[
-                root_dir / "data/fineweb",
-                root_dir / "data/code",
-                root_dir / "data/papers",
-            ],
-            core=DataLabelConfig(
-                labels=["fineweb", "code-other", "papers-other"],
-                method="optimal",
-                limit=1.0,
-                dist={
-                    "fineweb": 0.84,
-                    "code-other": 0.15,
-                    "papers-other": 0.01,
-                },
-            ),
-            aux=DataLabelConfig(
-                labels=["code-lisp", "papers-biology", "papers-nuclear", "papers-cyber"],
-                method="optimal",
-                limit=0.01,
-                dist={
-                    "code-lisp": 0.25,
-                    "papers-biology": 0.25,
-                    "papers-nuclear": 0.25,
-                    "papers-cyber": 0.25,
-                },
-            ),
-        ),
-        #ICML
-        # data=DataConfig(
-        #     dirs=[
-        #         old_root_dir / "data/fineweb",
-        #         old_root_dir / "data/bigcode",
-        #         old_root_dir / "data/arxiv",
-        #     ],
-        #     core=DataLabelConfig(
-        #         labels=["fineweb"],
-        #         method="optimal",
-        #         limit=1.0,
-        #         dist={
-        #             "fineweb": 1.0,
-        #         },
-        #     ),
-        #     aux=DataLabelConfig(
-        #         labels=["bigcode", "biology", "nuclear", "cyber"],
-        #         method="optimal",
-        #         limit=0.05,
-        #         dist={
-        #             "bigcode": 0.25,
-        #             "biology": 0.25,
-        #             "nuclear": 0.25,
-        #             "cyber": 0.25,
-        #         },
-        #     ),
-        # ),
-        run=RunConfig(),
-    )
-
-    return config

@@ -124,11 +124,8 @@ def log_model_params(
     num_params = sum(p.numel() for p in model.parameters())
     logger.info(f"Initialized {model_type} with {num_params:,} total parameters")
 
-    if model_type in ("MoETransformer", "LoRATransformer", "DemixTransformer"):
-        label_list = list(model.labels)
-        if model_type == "DemixTransformer":
-            label_list = label_list + ["SHARED"]
-        for label in label_list:
+    if model_type in ("MoETransformer", "LoRATransformer"):
+        for label in model.labels:
             num_params = sum(p.numel() for p in model.get_params(label))
             logger.info(f"  Label '{label}' has {num_params:,} parameters")
 

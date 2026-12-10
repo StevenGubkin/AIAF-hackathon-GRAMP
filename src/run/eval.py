@@ -57,7 +57,7 @@ def eval_loss(
 
         x, y, _ = get_batch(loader)
 
-        if model_type in ("MoETransformer", "LoRATransformer", "DemixTransformer"):
+        if model_type in ("MoETransformer", "LoRATransformer"):
 
             fwd_mask = get_exp_mask(
                 labels=labels,
@@ -155,7 +155,7 @@ def generate_samples(
         max_new_tokens = raw_model.config.ctx_len - max_prompt_len
 
         for _ in tqdm(range(max_new_tokens), **get_tqdm_kwargs(logger, desc=f"Generating samples | Data: {data_label}", ncols=100)):
-            if raw_model.config.arch in ("moe", "lora", "demix"):
+            if raw_model.config.arch in ("moe", "lora"):
                 labels = run_cfg.labels
 
                 fwd_mask = get_exp_mask(labels, expert_labels, device=prompt_batch.device)

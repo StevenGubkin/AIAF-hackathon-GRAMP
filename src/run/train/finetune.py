@@ -126,7 +126,7 @@ def do_finetune(
             no_sync_ctx = model.no_sync() if (is_ddp and not is_last_acc) else contextlib.nullcontext()
 
             with no_sync_ctx:
-                if model_type in ("MoETransformer", "LoRATransformer", "DemixTransformer"):
+                if model_type in ("MoETransformer", "LoRATransformer"):
                     fwd_mask = get_exp_mask(labels, expert_labels, device=x.device)
                     bck_mask = get_exp_mask(labels, expert_labels, device=x.device)
                     loss = model(x, targets=y, fwd_mask=fwd_mask, bck_mask=bck_mask)[1]
@@ -242,7 +242,7 @@ def do_finetune_old(
 
         x, y, _ = get_batch(loader)
 
-        if raw_model.config.arch in ("moe", "lora", "demix"):
+        if raw_model.config.arch in ("moe", "lora"):
             fwd_mask = get_exp_mask(labels, expert_labels, device=x.device)
             bck_mask = get_exp_mask(labels, expert_labels, device=x.device)
             loss = model(x, targets=y, fwd_mask=fwd_mask, bck_mask=bck_mask)[1]
