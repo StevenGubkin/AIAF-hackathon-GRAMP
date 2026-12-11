@@ -1,0 +1,346 @@
+{
+  "ckpt": "results/poset/seed_1_lore20/base",
+  "phase": "base",
+  "combine": "gate",
+  "c_width": null,
+  "params": {
+    "core": 26257920,
+    "A": 1578496,
+    "B": 1578496,
+    "C": 2170368
+  },
+  "profiles": {
+    "none": {
+      "probes": {
+        "heldout/all": {
+          "nll": 5.096450793850529,
+          "acc": 0.0,
+          "n": 222
+        },
+        "heldout/plant_attr": {
+          "nll": 4.557533744722605,
+          "acc": 0.0,
+          "n": 64
+        },
+        "heldout/recipe_none": {
+          "nll": 4.964981889724731,
+          "acc": 0.0,
+          "n": 10
+        },
+        "heldout/recipe_pair": {
+          "nll": 4.637935120612383,
+          "acc": 0.0,
+          "n": 64
+        },
+        "heldout/recipe_plant": {
+          "nll": 3.942599558830261,
+          "acc": 0.0,
+          "n": 10
+        },
+        "heldout/recipe_tool": {
+          "nll": 3.981359100341797,
+          "acc": 0.0,
+          "n": 10
+        },
+        "heldout/tool_attr": {
+          "nll": 6.4689478650689125,
+          "acc": 0.0,
+          "n": 64
+        },
+        "train/all": {
+          "nll": 4.847799117858703,
+          "acc": 0.006006006006006006,
+          "n": 333
+        },
+        "train/plant_attr": {
+          "nll": 3.9844153001904488,
+          "acc": 0.0,
+          "n": 96
+        },
+        "train/recipe_none": {
+          "nll": 5.234207312266032,
+          "acc": 0.0,
+          "n": 15
+        },
+        "train/recipe_pair": {
+          "nll": 4.8818153242270155,
+          "acc": 0.0,
+          "n": 96
+        },
+        "train/recipe_plant": {
+          "nll": 4.349867455164591,
+          "acc": 0.0,
+          "n": 15
+        },
+        "train/recipe_tool": {
+          "nll": 4.265220308303833,
+          "acc": 0.0,
+          "n": 15
+        },
+        "train/tool_attr": {
+          "nll": 5.7856202100714045,
+          "acc": 0.020833333333333332,
+          "n": 96
+        }
+      },
+      "test_loss": {
+        "core": 1.7552274227142335,
+        "fairy-tales": 1.5707961916923523,
+        "fairy-tales-lore": 3.6724685033162436,
+        "gardens": 1.7421362578868866,
+        "gardens-lore": 3.566981792449951,
+        "magical-objects": 1.620798271894455,
+        "magical-objects-lore": 3.707099676132202
+      }
+    },
+    "A": {
+      "probes": {
+        "heldout/all": {
+          "nll": 4.686981074109271,
+          "acc": 0.009009009009009009,
+          "n": 222
+        },
+        "heldout/plant_attr": {
+          "nll": 2.548763534752652,
+          "acc": 0.03125,
+          "n": 64
+        },
+        "heldout/recipe_none": {
+          "nll": 4.92282919883728,
+          "acc": 0.0,
+          "n": 10
+        },
+        "heldout/recipe_pair": {
+          "nll": 5.146038673818111,
+          "acc": 0.0,
+          "n": 64
+        },
+        "heldout/recipe_plant": {
+          "nll": 4.341487741470337,
+          "acc": 0.0,
+          "n": 10
+        },
+        "heldout/recipe_tool": {
+          "nll": 3.935912585258484,
+          "acc": 0.0,
+          "n": 10
+        },
+        "heldout/tool_attr": {
+          "nll": 6.500627528876066,
+          "acc": 0.0,
+          "n": 64
+        },
+        "train/all": {
+          "nll": 4.006495882239607,
+          "acc": 0.15915915915915915,
+          "n": 333
+        },
+        "train/plant_attr": {
+          "nll": 0.6818752232162902,
+          "acc": 0.5520833333333334,
+          "n": 96
+        },
+        "train/recipe_none": {
+          "nll": 5.18381306330363,
+          "acc": 0.0,
+          "n": 15
+        },
+        "train/recipe_pair": {
+          "nll": 5.224276003738244,
+          "acc": 0.0,
+          "n": 96
+        },
+        "train/recipe_plant": {
+          "nll": 4.762158727645874,
+          "acc": 0.0,
+          "n": 15
+        },
+        "train/recipe_tool": {
+          "nll": 4.210589265823364,
+          "acc": 0.0,
+          "n": 15
+        },
+        "train/tool_attr": {
+          "nll": 5.77941869944334,
+          "acc": 0.0,
+          "n": 96
+        }
+      },
+      "test_loss": {
+        "core": 1.7548535466194153,
+        "fairy-tales": 1.570769339799881,
+        "fairy-tales-lore": 2.941037575403849,
+        "gardens": 1.7125018537044525,
+        "gardens-lore": 1.669062852859497,
+        "magical-objects": 1.6225887000560761,
+        "magical-objects-lore": 3.222757577896118
+      }
+    },
+    "B": {
+      "probes": {
+        "heldout/all": {
+          "nll": 4.080212676310325,
+          "acc": 0.03153153153153153,
+          "n": 222
+        },
+        "heldout/plant_attr": {
+          "nll": 4.596117615699768,
+          "acc": 0.0,
+          "n": 64
+        },
+        "heldout/recipe_none": {
+          "nll": 5.00281548500061,
+          "acc": 0.0,
+          "n": 10
+        },
+        "heldout/recipe_pair": {
+          "nll": 5.216935288161039,
+          "acc": 0.0,
+          "n": 64
+        },
+        "heldout/recipe_plant": {
+          "nll": 3.951844048500061,
+          "acc": 0.0,
+          "n": 10
+        },
+        "heldout/recipe_tool": {
+          "nll": 4.599669289588928,
+          "acc": 0.0,
+          "n": 10
+        },
+        "heldout/tool_attr": {
+          "nll": 2.2223209384828806,
+          "acc": 0.109375,
+          "n": 64
+        },
+        "train/all": {
+          "nll": 3.404145331919059,
+          "acc": 0.19519519519519518,
+          "n": 333
+        },
+        "train/plant_attr": {
+          "nll": 4.004486194501321,
+          "acc": 0.0,
+          "n": 96
+        },
+        "train/recipe_none": {
+          "nll": 5.237130816777547,
+          "acc": 0.0,
+          "n": 15
+        },
+        "train/recipe_pair": {
+          "nll": 5.124374702572823,
+          "acc": 0.0,
+          "n": 96
+        },
+        "train/recipe_plant": {
+          "nll": 4.37629067103068,
+          "acc": 0.0,
+          "n": 15
+        },
+        "train/recipe_tool": {
+          "nll": 4.6121540546417235,
+          "acc": 0.0,
+          "n": 15
+        },
+        "train/tool_attr": {
+          "nll": 0.456522044512288,
+          "acc": 0.6770833333333334,
+          "n": 96
+        }
+      },
+      "test_loss": {
+        "core": 1.7553521990776062,
+        "fairy-tales": 1.56972137093544,
+        "fairy-tales-lore": 2.906547784805298,
+        "gardens": 1.7442492723464966,
+        "gardens-lore": 3.1872386932373047,
+        "magical-objects": 1.6077290952205658,
+        "magical-objects-lore": 1.7903738021850586
+      }
+    },
+    "AB": {
+      "probes": {
+        "heldout/all": {
+          "nll": 3.514176899718272,
+          "acc": 0.04954954954954955,
+          "n": 222
+        },
+        "heldout/plant_attr": {
+          "nll": 2.5468774146866053,
+          "acc": 0.03125,
+          "n": 64
+        },
+        "heldout/recipe_none": {
+          "nll": 4.9457261800765995,
+          "acc": 0.0,
+          "n": 10
+        },
+        "heldout/recipe_pair": {
+          "nll": 5.178788602352142,
+          "acc": 0.0,
+          "n": 64
+        },
+        "heldout/recipe_plant": {
+          "nll": 4.322259259223938,
+          "acc": 0.0,
+          "n": 10
+        },
+        "heldout/recipe_tool": {
+          "nll": 4.528384971618652,
+          "acc": 0.0,
+          "n": 10
+        },
+        "heldout/tool_attr": {
+          "nll": 2.308452227152884,
+          "acc": 0.140625,
+          "n": 64
+        },
+        "train/all": {
+          "nll": 2.4837300251531707,
+          "acc": 0.35435435435435436,
+          "n": 333
+        },
+        "train/plant_attr": {
+          "nll": 0.7072662918750817,
+          "acc": 0.4895833333333333,
+          "n": 96
+        },
+        "train/recipe_none": {
+          "nll": 5.169991795221964,
+          "acc": 0.0,
+          "n": 15
+        },
+        "train/recipe_pair": {
+          "nll": 5.1715583751599,
+          "acc": 0.0,
+          "n": 96
+        },
+        "train/recipe_plant": {
+          "nll": 4.799850304921468,
+          "acc": 0.0,
+          "n": 15
+        },
+        "train/recipe_tool": {
+          "nll": 4.603066809972128,
+          "acc": 0.0,
+          "n": 15
+        },
+        "train/tool_attr": {
+          "nll": 0.45959684050952393,
+          "acc": 0.7395833333333334,
+          "n": 96
+        }
+      },
+      "test_loss": {
+        "core": 1.754721862077713,
+        "fairy-tales": 1.5693862318992615,
+        "fairy-tales-lore": 2.3895508448282876,
+        "gardens": 1.7154794692993165,
+        "gardens-lore": 1.6163607835769653,
+        "magical-objects": 1.6092029511928558,
+        "magical-objects-lore": 1.6947972774505615
+      }
+    }
+  }
+}

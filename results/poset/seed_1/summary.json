@@ -1,0 +1,170 @@
+[
+  {
+    "dir": "graft_add_w0.03125",
+    "combine": "add",
+    "c_width": 0.03125,
+    "c_params": 528896,
+    "scores": {
+      "rememorized_A": -0.04004285027663996,
+      "rememorized_B": 0.03790956097733671,
+      "survives_A": {
+        "recipe_pair": null,
+        "recipe_plant": null,
+        "recipe_tool": null,
+        "recipe_none": null
+      },
+      "survives_B": {
+        "recipe_pair": null,
+        "recipe_plant": null,
+        "recipe_tool": null,
+        "recipe_none": null
+      }
+    },
+    "pair_nll": {
+      "AB": 4.840484999120235,
+      "ABC": 0.6956781381741166,
+      "ABC|A~": 0.6956781381741166,
+      "ABC|B~": 0.6956781381741166
+    }
+  },
+  {
+    "dir": "graft_add_w0.1",
+    "combine": "add",
+    "c_width": 0.1,
+    "c_params": 1578496,
+    "scores": {
+      "rememorized_A": 0.011697234208500258,
+      "rememorized_B": 0.051808858085561384,
+      "survives_A": {
+        "recipe_pair": null,
+        "recipe_plant": null,
+        "recipe_tool": null,
+        "recipe_none": null
+      },
+      "survives_B": {
+        "recipe_pair": null,
+        "recipe_plant": null,
+        "recipe_tool": null,
+        "recipe_none": null
+      }
+    },
+    "pair_nll": {
+      "AB": 4.840484999120235,
+      "ABC": 0.18766128300921991,
+      "ABC|A~": 0.18766128300921991,
+      "ABC|B~": 0.18766128300921991
+    }
+  },
+  {
+    "dir": "graft_gate_w0.03125",
+    "combine": "gate",
+    "c_width": 0.03125,
+    "c_params": 723456,
+    "scores": {
+      "rememorized_A": -0.02490176956284749,
+      "rememorized_B": 0.02501963502078908,
+      "survives_A": {
+        "recipe_pair": 0.17667977634771595,
+        "recipe_plant": 0.21168463506275262,
+        "recipe_tool": 0.15218337151003497,
+        "recipe_none": 0.2002770645549221
+      },
+      "survives_B": {
+        "recipe_pair": 0.1820213518173308,
+        "recipe_plant": 0.23902074404105028,
+        "recipe_tool": 0.13894777753392976,
+        "recipe_none": 0.27289519632992465
+      }
+    },
+    "pair_nll": {
+      "AB": 4.840484999120235,
+      "ABC": 0.08845564459625166,
+      "ABC|A~": 4.000897515565157,
+      "ABC|B~": 3.975514192134142
+    }
+  },
+  {
+    "dir": "graft_gate_w0.1",
+    "combine": "gate",
+    "c_width": 0.1,
+    "c_params": 2170368,
+    "scores": {
+      "rememorized_A": -0.07583270466253868,
+      "rememorized_B": 0.010215263355880962,
+      "survives_A": {
+        "recipe_pair": 0.15633326172278514,
+        "recipe_plant": 0.1841382248201861,
+        "recipe_tool": 0.15962615681989897,
+        "recipe_none": 0.2075052359742187
+      },
+      "survives_B": {
+        "recipe_pair": 0.17412193058919673,
+        "recipe_plant": 0.22464208955862236,
+        "recipe_tool": 0.108687596698838,
+        "recipe_none": 0.24662177334327268
+      }
+    },
+    "pair_nll": {
+      "AB": 4.840484999120235,
+      "ABC": 0.036982944553528796,
+      "ABC|A~": 4.089537855237722,
+      "ABC|B~": 4.0040899477899075
+    }
+  },
+  {
+    "dir": "graft_sum_w0.03125",
+    "combine": "sum",
+    "c_width": 0.03125,
+    "c_params": 726528,
+    "scores": {
+      "rememorized_A": -0.0580976304543028,
+      "rememorized_B": 0.0016635858295400243,
+      "survives_A": {
+        "recipe_pair": 0.7571949495721014,
+        "recipe_plant": 0.6558985292633687,
+        "recipe_tool": 0.8396694570109168,
+        "recipe_none": 0.7349701675169492
+      },
+      "survives_B": {
+        "recipe_pair": 0.7184307333193272,
+        "recipe_plant": 0.8237560546992966,
+        "recipe_tool": 0.5793318405137172,
+        "recipe_none": 0.7794100669142034
+      }
+    },
+    "pair_nll": {
+      "AB": 4.840484999120235,
+      "ABC": 0.1787437243037857,
+      "ABC|A~": 1.3106380496174097,
+      "ABC|B~": 1.4913467965088785
+    }
+  },
+  {
+    "dir": "graft_sum_w0.1",
+    "combine": "sum",
+    "c_width": 0.1,
+    "c_params": 2171392,
+    "scores": {
+      "rememorized_A": 0.022697487305217885,
+      "rememorized_B": -0.01294846989869545,
+      "survives_A": {
+        "recipe_pair": 0.8358154572968364,
+        "recipe_plant": 0.6854329700270284,
+        "recipe_tool": 0.9041993269227786,
+        "recipe_none": 0.7798830808834468
+      },
+      "survives_B": {
+        "recipe_pair": 0.840093002282226,
+        "recipe_plant": 0.9014100885942717,
+        "recipe_tool": 0.6663671008658966,
+        "recipe_none": 0.8409324244902786
+      }
+    },
+    "pair_nll": {
+      "AB": 4.840484999120235,
+      "ABC": 0.042218946386128664,
+      "ABC|A~": 0.830020064022392,
+      "ABC|B~": 0.8094952651299536
+    }
+  }
+]

@@ -1,0 +1,184 @@
+device cuda torch.bfloat16; params per module {'core': 26257920, 'A': 1578496, 'B': 1578496, 'C': 2170368}
+16494 micro-batches, 16494 steps:
+     7819  core                   fwd core             bck core
+     2584  core                   fwd core+A           bck core+A
+     2614  core                   fwd core+A+B         bck core+A+B
+     2666  core                   fwd core+B           bck core+B
+      126  gardens                fwd core+A           bck A
+       49  gardens                fwd core+A           bck core+A
+      121  gardens                fwd core+A+B         bck A
+       50  gardens                fwd core+A+B         bck core+A
+       34  gardens-lore           fwd core+A           bck A
+       26  gardens-lore           fwd core+A+B         bck A
+      118  magical-objects        fwd core+B           bck B
+       45  magical-objects        fwd core+B           bck core+B
+      120  magical-objects        fwd core+B+A         bck B
+       62  magical-objects        fwd core+B+A         bck core+B
+       31  magical-objects-lore   fwd core+B           bck B
+       29  magical-objects-lore   fwd core+B+A         bck B
+step 100/16494 lr 3.03e-04 6.5s | core=5.912 magical-objects=5.958 gardens=6.016 magical-objects-lore=6.000
+step 200/16494 lr 6.06e-04 11.3s | core=4.302 magical-objects=4.398 gardens=4.281
+step 300/16494 lr 9.10e-04 16.3s | core=3.626 magical-objects=3.500 gardens=3.539
+step 400/16494 lr 1.21e-03 21.1s | core=3.204 magical-objects=3.138 magical-objects-lore=4.516 gardens=3.250
+step 500/16494 lr 1.52e-03 26.0s | core=2.926 magical-objects=2.912 gardens=3.047 gardens-lore=4.469
+step 600/16494 lr 1.82e-03 30.8s | core=2.741 magical-objects=2.703 gardens=2.773 gardens-lore=4.125
+step 700/16494 lr 2.12e-03 35.8s | core=2.624 gardens=2.695 magical-objects=2.562 gardens-lore=4.062
+step 800/16494 lr 2.43e-03 40.7s | core=2.532 magical-objects=2.463 gardens=2.555
+step 900/16494 lr 2.73e-03 45.5s | core=2.475 gardens=2.487 magical-objects-lore=4.031 magical-objects=2.375
+step 1000/16494 lr 3.03e-03 50.3s | core=2.437 gardens=2.463 magical-objects-lore=3.938 magical-objects=2.391 gardens-lore=3.984
+step 1100/16494 lr 3.34e-03 55.2s | core=2.405 gardens=2.422 magical-objects-lore=3.703 magical-objects=2.359
+step 1200/16494 lr 3.64e-03 60.1s | core=2.366 magical-objects=2.281 gardens=2.378
+step 1300/16494 lr 3.94e-03 65.0s | core=2.346 magical-objects=2.266 magical-objects-lore=3.766 gardens=2.352 gardens-lore=3.844
+step 1400/16494 lr 4.24e-03 69.8s | core=2.314 gardens=2.318 magical-objects=2.258
+step 1500/16494 lr 4.55e-03 74.7s | core=2.296 magical-objects=2.242 gardens=2.266
+step 1600/16494 lr 4.85e-03 79.6s | core=2.272 magical-objects=2.206 gardens=2.328 magical-objects-lore=3.672
+step 1700/16494 lr 5.00e-03 84.5s | core=2.256 magical-objects=2.163 gardens-lore=3.797 gardens=2.312
+step 1800/16494 lr 5.00e-03 89.4s | core=2.223 magical-objects=2.156 gardens=2.266 gardens-lore=3.562
+step 1900/16494 lr 5.00e-03 94.2s | core=2.201 gardens=2.223 magical-objects=2.141
+step 2000/16494 lr 5.00e-03 99.0s | core=2.179 gardens=2.195 gardens-lore=3.188 magical-objects-lore=3.859
+step 2100/16494 lr 5.00e-03 103.9s | core=2.154 magical-objects=2.102 gardens=2.195 magical-objects-lore=3.344
+step 2200/16494 lr 5.00e-03 108.8s | core=2.134 gardens=2.125 magical-objects=2.094
+step 2300/16494 lr 5.00e-03 113.7s | core=2.112 magical-objects=2.031 gardens=2.125
+step 2400/16494 lr 5.00e-03 118.5s | core=2.100 gardens=2.125 magical-objects=2.028 gardens-lore=3.281
+step 2500/16494 lr 5.00e-03 123.4s | core=2.086 magical-objects-lore=3.359 gardens=2.109
+step 2600/16494 lr 5.00e-03 128.3s | core=2.071 gardens=2.083
+step 2700/16494 lr 5.00e-03 133.2s | core=2.059 gardens=2.059 magical-objects=1.996
+step 2800/16494 lr 5.00e-03 138.0s | core=2.055 magical-objects=1.992 gardens=2.047 gardens-lore=3.156 magical-objects-lore=3.297
+step 2900/16494 lr 5.00e-03 142.9s | core=2.040 magical-objects=2.004 gardens=2.042 magical-objects-lore=2.984
+step 3000/16494 lr 5.00e-03 147.8s | core=2.028 gardens=2.051 magical-objects=1.959 gardens-lore=3.172
+step 3100/16494 lr 5.00e-03 152.7s | core=2.017 gardens=2.062 magical-objects=1.973
+step 3200/16494 lr 5.00e-03 157.6s | core=2.005 gardens=2.047 gardens-lore=2.938
+step 3300/16494 lr 5.00e-03 162.5s | core=2.001 magical-objects=1.940 gardens=2.016 gardens-lore=2.984
+step 3400/16494 lr 5.00e-03 167.4s | core=1.992 gardens=2.000 magical-objects=1.901
+step 3500/16494 lr 5.00e-03 172.3s | core=1.986 gardens=2.037 magical-objects=1.898
+step 3600/16494 lr 5.00e-03 177.2s | core=1.976 magical-objects=1.945 gardens=1.996
+step 3700/16494 lr 5.00e-03 182.1s | core=1.973 magical-objects=1.928 gardens=1.977
+step 3800/16494 lr 5.00e-03 186.9s | core=1.968 magical-objects=1.922
+step 3900/16494 lr 5.00e-03 191.8s | core=1.962 gardens-lore=2.953 gardens=1.992 magical-objects-lore=3.500
+step 4000/16494 lr 5.00e-03 196.7s | core=1.958 magical-objects=1.914 gardens=1.961
+step 4100/16494 lr 5.00e-03 201.5s | core=1.950 magical-objects=1.898 gardens=1.982
+step 4200/16494 lr 5.00e-03 206.4s | core=1.947 gardens=1.953 magical-objects=1.875
+step 4300/16494 lr 5.00e-03 211.3s | core=1.940 gardens=1.961 magical-objects-lore=3.188 magical-objects=1.891
+step 4400/16494 lr 5.00e-03 216.1s | core=1.940 magical-objects=1.857 gardens=1.961
+step 4500/16494 lr 5.00e-03 221.0s | core=1.932 gardens=1.943
+step 4600/16494 lr 5.00e-03 225.9s | core=1.927 gardens=1.945 magical-objects=1.859
+step 4700/16494 lr 5.00e-03 230.8s | core=1.925 gardens-lore=2.984 gardens=1.938
+step 4800/16494 lr 5.00e-03 235.7s | core=1.918 magical-objects=1.875 gardens=1.918 gardens-lore=2.719
+step 4900/16494 lr 5.00e-03 240.5s | core=1.915 magical-objects=1.867 gardens=1.922
+step 5000/16494 lr 5.00e-03 245.3s | core=1.912 gardens=1.939 magical-objects=1.848 gardens-lore=2.719
+step 5100/16494 lr 5.00e-03 250.2s | core=1.907 magical-objects=1.836 gardens-lore=2.641
+step 5200/16494 lr 5.00e-03 255.2s | core=1.906 gardens=1.925 magical-objects=1.820
+step 5300/16494 lr 5.00e-03 260.3s | core=1.902 gardens=1.945
+step 5400/16494 lr 5.00e-03 265.2s | core=1.901 magical-objects=1.870 gardens=1.930 magical-objects-lore=3.281
+step 5500/16494 lr 5.00e-03 270.2s | core=1.897 magical-objects-lore=2.898 gardens=1.922
+step 5600/16494 lr 5.00e-03 275.2s | core=1.896 magical-objects=1.844 gardens-lore=2.844 gardens=1.938
+step 5700/16494 lr 5.00e-03 280.2s | core=1.895 magical-objects=1.842 gardens=1.930
+step 5800/16494 lr 5.00e-03 285.2s | core=1.887 gardens=1.906 magical-objects-lore=2.961 magical-objects=1.828
+step 5900/16494 lr 5.00e-03 290.2s | core=1.885 magical-objects=1.824 gardens=1.930
+step 6000/16494 lr 5.00e-03 295.2s | core=1.878 gardens=1.897
+step 6100/16494 lr 5.00e-03 300.2s | core=1.879 magical-objects=1.812 gardens=1.906
+step 6200/16494 lr 5.00e-03 305.1s | core=1.879 magical-objects=1.824 gardens=1.906 gardens-lore=2.656
+step 6300/16494 lr 5.00e-03 310.1s | core=1.876 magical-objects=1.824
+step 6400/16494 lr 5.00e-03 315.1s | core=1.875 magical-objects=1.797 gardens=1.914 gardens-lore=2.609
+step 6500/16494 lr 5.00e-03 320.1s | core=1.873 gardens=1.898 gardens-lore=2.406 magical-objects=1.820
+step 6600/16494 lr 5.00e-03 325.1s | core=1.869 gardens=1.885 magical-objects=1.802
+step 6700/16494 lr 5.00e-03 330.2s | core=1.871 gardens=1.887 magical-objects=1.820
+step 6800/16494 lr 5.00e-03 335.3s | core=1.863 gardens=1.898 gardens-lore=2.578
+step 6900/16494 lr 5.00e-03 340.3s | core=1.862 gardens=1.891 magical-objects=1.809 gardens-lore=2.375
+step 7000/16494 lr 5.00e-03 345.4s | core=1.857 magical-objects=1.812 gardens=1.859
+step 7100/16494 lr 5.00e-03 350.3s | core=1.859 magical-objects=1.789 gardens-lore=2.453
+step 7200/16494 lr 5.00e-03 355.2s | magical-objects=1.805 core=1.857 gardens-lore=2.312
+step 7300/16494 lr 5.00e-03 360.1s | core=1.858 magical-objects=1.807 gardens=1.872
+step 7400/16494 lr 5.00e-03 364.9s | core=1.853 gardens=1.873 magical-objects=1.801
+step 7500/16494 lr 5.00e-03 369.8s | core=1.850 magical-objects-lore=3.203 magical-objects=1.789 gardens=1.887
+step 7600/16494 lr 5.00e-03 374.6s | core=1.849 magical-objects-lore=2.695 gardens=1.852 magical-objects=1.784 gardens-lore=2.609
+step 7700/16494 lr 5.00e-03 379.4s | core=1.849 magical-objects=1.766 gardens=1.865
+step 7800/16494 lr 5.00e-03 384.3s | core=1.847 magical-objects=1.805 gardens=1.873
+step 7900/16494 lr 5.00e-03 389.1s | core=1.840 gardens-lore=2.359 gardens=1.877
+step 8000/16494 lr 5.00e-03 394.0s | core=1.845 gardens=1.863 magical-objects=1.781
+step 8100/16494 lr 5.00e-03 398.8s | core=1.840 gardens-lore=2.289
+step 8200/16494 lr 5.00e-03 403.7s | core=1.839 gardens=1.887 magical-objects=1.766 gardens-lore=2.297
+step 8300/16494 lr 5.00e-03 408.5s | core=1.837 magical-objects=1.784 gardens-lore=2.156
+step 8400/16494 lr 5.00e-03 413.3s | core=1.839 gardens=1.898 magical-objects=1.793 gardens-lore=2.125
+step 8500/16494 lr 5.00e-03 418.2s | core=1.836 gardens=1.861 magical-objects=1.792
+step 8600/16494 lr 5.00e-03 423.1s | core=1.831 gardens-lore=2.297 gardens=1.859
+step 8700/16494 lr 5.00e-03 427.9s | core=1.832 magical-objects=1.797 gardens=1.842
+step 8800/16494 lr 5.00e-03 432.7s | core=1.829 magical-objects=1.779 gardens=1.836
+step 8900/16494 lr 5.00e-03 437.6s | core=1.826 gardens=1.849 magical-objects=1.763 gardens-lore=2.188
+step 9000/16494 lr 5.00e-03 442.4s | core=1.822 magical-objects=1.763
+step 9100/16494 lr 5.00e-03 447.3s | core=1.827 magical-objects-lore=2.859 magical-objects=1.754 gardens=1.883
+step 9200/16494 lr 5.00e-03 452.1s | core=1.829 magical-objects=1.752 gardens=1.836
+step 9300/16494 lr 5.00e-03 457.0s | core=1.823 magical-objects=1.758 gardens-lore=2.188 gardens=1.867
+step 9400/16494 lr 5.00e-03 461.9s | core=1.823 gardens=1.844 magical-objects-lore=2.844 magical-objects=1.766
+step 9500/16494 lr 5.00e-03 466.7s | core=1.825 gardens=1.849 magical-objects=1.770
+step 9600/16494 lr 5.00e-03 471.6s | core=1.820 gardens=1.848
+step 9700/16494 lr 5.00e-03 476.4s | core=1.815 magical-objects=1.766 gardens=1.844
+step 9800/16494 lr 5.00e-03 481.2s | core=1.817 gardens=1.834 gardens-lore=2.188
+step 9900/16494 lr 5.00e-03 486.1s | core=1.818 magical-objects=1.781 gardens=1.828
+step 10000/16494 lr 5.00e-03 491.0s | core=1.813 magical-objects=1.762 gardens=1.824
+step 10100/16494 lr 5.00e-03 495.8s | magical-objects=1.775 core=1.815 gardens=1.825 magical-objects-lore=2.734
+step 10200/16494 lr 5.00e-03 500.7s | core=1.814 gardens-lore=2.281 magical-objects=1.750
+step 10300/16494 lr 5.00e-03 505.5s | core=1.812 gardens=1.823 magical-objects=1.758
+step 10400/16494 lr 5.00e-03 510.3s | magical-objects=1.758 core=1.813 gardens=1.836 magical-objects-lore=2.547
+step 10500/16494 lr 5.00e-03 515.1s | magical-objects=1.747 core=1.811 gardens=1.832 magical-objects-lore=2.438
+step 10600/16494 lr 5.00e-03 520.0s | core=1.801 magical-objects=1.755 gardens=1.867 gardens-lore=2.141
+step 10700/16494 lr 5.00e-03 524.8s | core=1.805 magical-objects=1.760 gardens=1.828
+step 10800/16494 lr 5.00e-03 529.7s | core=1.802 gardens=1.840 magical-objects=1.766 magical-objects-lore=2.531
+step 10900/16494 lr 5.00e-03 534.6s | core=1.801 gardens=1.824
+step 11000/16494 lr 5.00e-03 539.4s | core=1.806 magical-objects-lore=2.391 magical-objects=1.753 gardens=1.832
+step 11100/16494 lr 5.00e-03 544.2s | core=1.802 gardens=1.820 gardens-lore=2.219 magical-objects=1.742
+step 11200/16494 lr 5.00e-03 549.1s | core=1.802 gardens=1.820 magical-objects=1.755
+step 11300/16494 lr 5.00e-03 553.9s | core=1.802 magical-objects=1.746 magical-objects-lore=2.438
+step 11400/16494 lr 5.00e-03 558.7s | magical-objects=1.777 core=1.802 gardens=1.828
+step 11500/16494 lr 5.00e-03 563.6s | gardens=1.836 core=1.798
+step 11600/16494 lr 5.00e-03 568.4s | core=1.799 gardens=1.816 magical-objects=1.766
+step 11700/16494 lr 5.00e-03 573.3s | core=1.797 magical-objects=1.742
+step 11800/16494 lr 5.00e-03 578.2s | core=1.800 gardens-lore=2.234 magical-objects-lore=2.703 gardens=1.820
+step 11900/16494 lr 5.00e-03 583.0s | core=1.797 gardens=1.812 magical-objects=1.727
+step 12000/16494 lr 5.00e-03 587.9s | core=1.793 magical-objects=1.732 gardens=1.836
+step 12100/16494 lr 5.00e-03 592.7s | core=1.794 gardens=1.818 magical-objects=1.734 magical-objects-lore=2.672
+step 12200/16494 lr 5.00e-03 597.6s | core=1.798 gardens=1.805 magical-objects=1.750 magical-objects-lore=2.406
+step 12300/16494 lr 5.00e-03 602.5s | core=1.794 magical-objects=1.732 gardens=1.805
+step 12400/16494 lr 5.00e-03 607.4s | magical-objects=1.734 core=1.790
+step 12500/16494 lr 5.00e-03 612.3s | core=1.789 magical-objects=1.711 magical-objects-lore=2.453
+step 12600/16494 lr 5.00e-03 617.2s | core=1.794 gardens=1.809 magical-objects=1.746 magical-objects-lore=2.359
+step 12700/16494 lr 5.00e-03 622.1s | core=1.790 gardens=1.797 magical-objects=1.721 magical-objects-lore=2.250 gardens-lore=2.438
+step 12800/16494 lr 5.00e-03 627.0s | core=1.788 gardens=1.832
+step 12900/16494 lr 5.00e-03 631.8s | core=1.789 magical-objects-lore=2.328 magical-objects=1.719
+step 13000/16494 lr 5.00e-03 636.7s | core=1.790 magical-objects=1.729 gardens=1.781
+step 13100/16494 lr 5.00e-03 641.5s | core=1.788 magical-objects=1.746
+step 13200/16494 lr 5.00e-03 646.4s | core=1.788 magical-objects-lore=2.245 magical-objects=1.719
+step 13300/16494 lr 5.00e-03 651.2s | gardens=1.797 core=1.789 magical-objects=1.758 magical-objects-lore=2.250
+step 13400/16494 lr 5.00e-03 656.1s | core=1.784 gardens=1.818 magical-objects=1.752 magical-objects-lore=2.203
+step 13500/16494 lr 5.00e-03 660.9s | core=1.782 gardens=1.816 magical-objects=1.703
+step 13600/16494 lr 5.00e-03 665.8s | core=1.786 gardens=1.818 magical-objects=1.719
+step 13700/16494 lr 5.00e-03 670.7s | core=1.785 gardens=1.832 magical-objects=1.758
+step 13800/16494 lr 5.00e-03 675.5s | core=1.783 magical-objects=1.732 magical-objects-lore=2.375 gardens=1.820
+step 13900/16494 lr 5.00e-03 680.4s | core=1.780 magical-objects-lore=2.188 gardens=1.824 gardens-lore=2.203 magical-objects=1.734
+step 14000/16494 lr 5.00e-03 685.2s | core=1.783 magical-objects-lore=2.156 magical-objects=1.715 gardens-lore=2.484
+step 14100/16494 lr 5.00e-03 690.1s | core=1.782 magical-objects-lore=2.156 gardens=1.794 magical-objects=1.733
+step 14200/16494 lr 5.00e-03 695.0s | core=1.779 magical-objects=1.711 magical-objects-lore=2.156 gardens=1.789
+step 14300/16494 lr 5.00e-03 699.8s | core=1.780 gardens=1.823 gardens-lore=2.219 magical-objects=1.723 magical-objects-lore=2.062
+step 14400/16494 lr 5.00e-03 704.7s | core=1.777 gardens-lore=2.234 magical-objects-lore=2.000 gardens=1.812
+step 14500/16494 lr 5.00e-03 709.6s | core=1.782 magical-objects=1.758 gardens=1.789
+step 14600/16494 lr 5.00e-03 714.5s | core=1.780 gardens=1.801 magical-objects-lore=2.203
+step 14700/16494 lr 5.00e-03 719.4s | core=1.773 magical-objects=1.691 gardens=1.789
+step 14800/16494 lr 5.00e-03 724.2s | core=1.778 gardens=1.792 magical-objects=1.711 magical-objects-lore=2.047
+step 14900/16494 lr 4.83e-03 729.1s | core=1.778 gardens-lore=2.156 gardens=1.786 magical-objects=1.719
+step 15000/16494 lr 4.53e-03 734.0s | core=1.769 gardens=1.766 gardens-lore=2.016
+step 15100/16494 lr 4.23e-03 738.9s | core=1.761 gardens=1.766 magical-objects=1.715
+step 15200/16494 lr 3.92e-03 743.8s | core=1.754 gardens=1.797 magical-objects=1.723 gardens-lore=2.016
+step 15300/16494 lr 3.62e-03 748.7s | core=1.748 magical-objects=1.708 gardens=1.785
+step 15400/16494 lr 3.32e-03 753.6s | core=1.739 magical-objects=1.664 gardens=1.789
+step 15500/16494 lr 3.01e-03 758.5s | core=1.725 magical-objects=1.695 gardens=1.758 magical-objects-lore=2.141
+step 15600/16494 lr 2.71e-03 763.4s | core=1.723 gardens=1.758 magical-objects=1.652
+step 15700/16494 lr 2.41e-03 768.3s | core=1.709 gardens=1.703 magical-objects=1.684 gardens-lore=1.961
+step 15800/16494 lr 2.10e-03 773.2s | core=1.701 magical-objects=1.641
+step 15900/16494 lr 1.80e-03 778.0s | core=1.693 gardens=1.664
+step 16000/16494 lr 1.50e-03 782.9s | core=1.688 gardens=1.703 magical-objects=1.633
+step 16100/16494 lr 1.19e-03 787.8s | core=1.677 gardens=1.715 magical-objects=1.613
+step 16200/16494 lr 8.91e-04 792.6s | core=1.676 gardens-lore=1.938 gardens=1.688 magical-objects=1.615
+step 16300/16494 lr 5.88e-04 797.5s | core=1.670 gardens-lore=1.852 magical-objects=1.633 gardens=1.703
+step 16400/16494 lr 2.85e-04 802.4s | core=1.671 magical-objects=1.609 magical-objects-lore=1.938
+step 16494/16494 lr 1.00e-08 807.0s | core=1.667 gardens-lore=1.961 magical-objects=1.602 gardens=1.688
+saved results/poset/seed_1/base/checkpoint.pth

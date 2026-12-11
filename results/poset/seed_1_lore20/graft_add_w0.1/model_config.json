@@ -1,0 +1,27 @@
+{
+  "arch": "poset",
+  "ctx_len": 256,
+  "vocab_size": 4096,
+  "num_layers": 8,
+  "num_heads": 8,
+  "num_key_value": 2,
+  "attn_bias": true,
+  "eos_token_id": 1,
+  "embed_dim": 512,
+  "mlp_dim": 2048,
+  "core_param_prc": 1.0,
+  "aux_param_prc": 0.1,
+  "parents": {
+    "C": [
+      "A",
+      "B"
+    ]
+  },
+  "combine": "add",
+  "aux_param_prcs": {
+    "C": 0.1
+  },
+  "skip_prcs": {
+    "C": 1.0
+  }
+}

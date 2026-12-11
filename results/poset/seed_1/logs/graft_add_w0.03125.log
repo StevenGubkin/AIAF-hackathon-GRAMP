@@ -1,0 +1,16 @@
+device cuda torch.bfloat16; params per module {'core': 26257920, 'A': 1578496, 'B': 1578496, 'C': 528896}
+771 micro-batches, 771 steps:
+      247  core                   fwd core+A+B+C       bck C
+      344  fairy-tales            fwd core+A+B+C       bck C
+      170  fairy-tales-lore       fwd core+A+B+C       bck C
+        5  gardens                fwd core+A+B+C       bck C
+        5  magical-objects        fwd core+A+B+C       bck C
+step 100/771 lr 5.00e-03 5.0s | core=1.655 fairy-tales-lore=2.377 fairy-tales=1.566 gardens=1.703 magical-objects=1.625
+step 200/771 lr 5.00e-03 9.5s | fairy-tales-lore=2.120 core=1.660 fairy-tales=1.569 magical-objects=1.625
+step 300/771 lr 5.00e-03 14.0s | fairy-tales-lore=1.973 fairy-tales=1.571 core=1.656 gardens=1.691
+step 400/771 lr 5.00e-03 18.4s | fairy-tales-lore=1.865 fairy-tales=1.570 core=1.669
+step 500/771 lr 5.00e-03 22.9s | fairy-tales=1.566 core=1.659 fairy-tales-lore=1.776
+step 600/771 lr 5.00e-03 27.4s | fairy-tales=1.564 fairy-tales-lore=1.715 core=1.661 gardens=1.703
+step 700/771 lr 4.61e-03 31.8s | fairy-tales-lore=1.665 core=1.659 fairy-tales=1.562 magical-objects=1.617
+step 771/771 lr 1.00e-08 35.0s | core=1.657 fairy-tales=1.564 fairy-tales-lore=1.632 magical-objects=1.625 gardens=1.711
+saved results/poset/seed_1/graft_add_w0.03125/checkpoint.pth

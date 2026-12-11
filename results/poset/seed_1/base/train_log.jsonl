@@ -1,0 +1,165 @@
+{"step": 100, "lr": 0.00030322346270466954, "elapsed_s": 6.5, "loss": {"core": 5.9116, "magical-objects": 5.9583, "gardens": 6.0156, "magical-objects-lore": 6.0}}
+{"step": 200, "lr": 0.0006064369254093391, "elapsed_s": 11.3, "loss": {"core": 4.3019, "magical-objects": 4.3984, "gardens": 4.2812}}
+{"step": 300, "lr": 0.0009096503881140086, "elapsed_s": 16.3, "loss": {"core": 3.6257, "magical-objects": 3.5, "gardens": 3.5391}}
+{"step": 400, "lr": 0.001212863850818678, "elapsed_s": 21.1, "loss": {"core": 3.2043, "magical-objects": 3.1375, "magical-objects-lore": 4.5156, "gardens": 3.25}}
+{"step": 500, "lr": 0.0015160773135233477, "elapsed_s": 26.0, "loss": {"core": 2.926, "magical-objects": 2.9115, "gardens": 3.0469, "gardens-lore": 4.4688}}
+{"step": 600, "lr": 0.0018192907762280173, "elapsed_s": 30.8, "loss": {"core": 2.7415, "magical-objects": 2.7031, "gardens": 2.7734, "gardens-lore": 4.125}}
+{"step": 700, "lr": 0.0021225042389326865, "elapsed_s": 35.8, "loss": {"core": 2.624, "gardens": 2.6953, "magical-objects": 2.5625, "gardens-lore": 4.0625}}
+{"step": 800, "lr": 0.0024257177016373563, "elapsed_s": 40.7, "loss": {"core": 2.5316, "magical-objects": 2.4635, "gardens": 2.5547}}
+{"step": 900, "lr": 0.002728931164342025, "elapsed_s": 45.5, "loss": {"core": 2.4748, "gardens": 2.4875, "magical-objects-lore": 4.0312, "magical-objects": 2.375}}
+{"step": 1000, "lr": 0.003032144627046695, "elapsed_s": 50.3, "loss": {"core": 2.4372, "gardens": 2.4635, "magical-objects-lore": 3.9375, "magical-objects": 2.3906, "gardens-lore": 3.9844}}
+{"step": 1100, "lr": 0.003335358089751365, "elapsed_s": 55.2, "loss": {"core": 2.4049, "gardens": 2.4219, "magical-objects-lore": 3.7031, "magical-objects": 2.3594}}
+{"step": 1200, "lr": 0.003638571552456034, "elapsed_s": 60.1, "loss": {"core": 2.3662, "magical-objects": 2.2812, "gardens": 2.3781}}
+{"step": 1300, "lr": 0.003941785015160703, "elapsed_s": 65.0, "loss": {"core": 2.3464, "magical-objects": 2.2656, "magical-objects-lore": 3.7656, "gardens": 2.3516, "gardens-lore": 3.8438}}
+{"step": 1400, "lr": 0.004244998477865373, "elapsed_s": 69.8, "loss": {"core": 2.3141, "gardens": 2.3177, "magical-objects": 2.2578}}
+{"step": 1500, "lr": 0.004548211940570042, "elapsed_s": 74.7, "loss": {"core": 2.2961, "magical-objects": 2.2422, "gardens": 2.2656}}
+{"step": 1600, "lr": 0.004851425403274713, "elapsed_s": 79.6, "loss": {"core": 2.2722, "magical-objects": 2.2057, "gardens": 2.3281, "magical-objects-lore": 3.6719}}
+{"step": 1700, "lr": 0.005, "elapsed_s": 84.5, "loss": {"core": 2.2562, "magical-objects": 2.1625, "gardens-lore": 3.7969, "gardens": 2.3125}}
+{"step": 1800, "lr": 0.005, "elapsed_s": 89.4, "loss": {"core": 2.2227, "magical-objects": 2.1562, "gardens": 2.2656, "gardens-lore": 3.5625}}
+{"step": 1900, "lr": 0.005, "elapsed_s": 94.2, "loss": {"core": 2.2011, "gardens": 2.2227, "magical-objects": 2.1406}}
+{"step": 2000, "lr": 0.005, "elapsed_s": 99.0, "loss": {"core": 2.1788, "gardens": 2.1953, "gardens-lore": 3.1875, "magical-objects-lore": 3.8594}}
+{"step": 2100, "lr": 0.005, "elapsed_s": 103.9, "loss": {"core": 2.1535, "magical-objects": 2.1016, "gardens": 2.1953, "magical-objects-lore": 3.3438}}
+{"step": 2200, "lr": 0.005, "elapsed_s": 108.8, "loss": {"core": 2.1336, "gardens": 2.125, "magical-objects": 2.0938}}
+{"step": 2300, "lr": 0.005, "elapsed_s": 113.7, "loss": {"core": 2.1122, "magical-objects": 2.0312, "gardens": 2.125}}
+{"step": 2400, "lr": 0.005, "elapsed_s": 118.5, "loss": {"core": 2.1004, "gardens": 2.125, "magical-objects": 2.0281, "gardens-lore": 3.2812}}
+{"step": 2500, "lr": 0.005, "elapsed_s": 123.4, "loss": {"core": 2.0864, "magical-objects-lore": 3.3594, "gardens": 2.1094}}
+{"step": 2600, "lr": 0.005, "elapsed_s": 128.3, "loss": {"core": 2.0706, "gardens": 2.0833}}
+{"step": 2700, "lr": 0.005, "elapsed_s": 133.2, "loss": {"core": 2.0588, "gardens": 2.0594, "magical-objects": 1.9961}}
+{"step": 2800, "lr": 0.005, "elapsed_s": 138.0, "loss": {"core": 2.0554, "magical-objects": 1.9922, "gardens": 2.0469, "gardens-lore": 3.1562, "magical-objects-lore": 3.2969}}
+{"step": 2900, "lr": 0.005, "elapsed_s": 142.9, "loss": {"core": 2.0396, "magical-objects": 2.0039, "gardens": 2.0417, "magical-objects-lore": 2.9844}}
+{"step": 3000, "lr": 0.005, "elapsed_s": 147.8, "loss": {"core": 2.0277, "gardens": 2.0508, "magical-objects": 1.959, "gardens-lore": 3.1719}}
+{"step": 3100, "lr": 0.005, "elapsed_s": 152.7, "loss": {"core": 2.0166, "gardens": 2.0625, "magical-objects": 1.9727}}
+{"step": 3200, "lr": 0.005, "elapsed_s": 157.6, "loss": {"core": 2.0045, "gardens": 2.0469, "gardens-lore": 2.9375}}
+{"step": 3300, "lr": 0.005, "elapsed_s": 162.5, "loss": {"core": 2.0009, "magical-objects": 1.9401, "gardens": 2.0156, "gardens-lore": 2.9844}}
+{"step": 3400, "lr": 0.005, "elapsed_s": 167.4, "loss": {"core": 1.9919, "gardens": 2.0, "magical-objects": 1.901}}
+{"step": 3500, "lr": 0.005, "elapsed_s": 172.3, "loss": {"core": 1.9863, "gardens": 2.0365, "magical-objects": 1.8984}}
+{"step": 3600, "lr": 0.005, "elapsed_s": 177.2, "loss": {"core": 1.9758, "magical-objects": 1.9453, "gardens": 1.9961}}
+{"step": 3700, "lr": 0.005, "elapsed_s": 182.1, "loss": {"core": 1.9734, "magical-objects": 1.9277, "gardens": 1.9766}}
+{"step": 3800, "lr": 0.005, "elapsed_s": 186.9, "loss": {"core": 1.968, "magical-objects": 1.9219}}
+{"step": 3900, "lr": 0.005, "elapsed_s": 191.8, "loss": {"core": 1.9617, "gardens-lore": 2.9531, "gardens": 1.9922, "magical-objects-lore": 3.5}}
+{"step": 4000, "lr": 0.005, "elapsed_s": 196.7, "loss": {"core": 1.9583, "magical-objects": 1.9141, "gardens": 1.9609}}
+{"step": 4100, "lr": 0.005, "elapsed_s": 201.5, "loss": {"core": 1.9504, "magical-objects": 1.8984, "gardens": 1.9818}}
+{"step": 4200, "lr": 0.005, "elapsed_s": 206.4, "loss": {"core": 1.9473, "gardens": 1.9531, "magical-objects": 1.875}}
+{"step": 4300, "lr": 0.005, "elapsed_s": 211.3, "loss": {"core": 1.9401, "gardens": 1.9609, "magical-objects-lore": 3.1875, "magical-objects": 1.8906}}
+{"step": 4400, "lr": 0.005, "elapsed_s": 216.1, "loss": {"core": 1.9401, "magical-objects": 1.8568, "gardens": 1.9609}}
+{"step": 4500, "lr": 0.005, "elapsed_s": 221.0, "loss": {"core": 1.9318, "gardens": 1.9427}}
+{"step": 4600, "lr": 0.005, "elapsed_s": 225.9, "loss": {"core": 1.9265, "gardens": 1.9453, "magical-objects": 1.8594}}
+{"step": 4700, "lr": 0.005, "elapsed_s": 230.8, "loss": {"core": 1.9255, "gardens-lore": 2.9844, "gardens": 1.9375}}
+{"step": 4800, "lr": 0.005, "elapsed_s": 235.7, "loss": {"core": 1.9184, "magical-objects": 1.875, "gardens": 1.918, "gardens-lore": 2.7188}}
+{"step": 4900, "lr": 0.005, "elapsed_s": 240.5, "loss": {"core": 1.9146, "magical-objects": 1.8672, "gardens": 1.9219}}
+{"step": 5000, "lr": 0.005, "elapsed_s": 245.3, "loss": {"core": 1.9122, "gardens": 1.9386, "magical-objects": 1.8477, "gardens-lore": 2.7188}}
+{"step": 5100, "lr": 0.005, "elapsed_s": 250.2, "loss": {"core": 1.907, "magical-objects": 1.8359, "gardens-lore": 2.6406}}
+{"step": 5200, "lr": 0.005, "elapsed_s": 255.2, "loss": {"core": 1.9062, "gardens": 1.9245, "magical-objects": 1.8203}}
+{"step": 5300, "lr": 0.005, "elapsed_s": 260.3, "loss": {"core": 1.902, "gardens": 1.9453}}
+{"step": 5400, "lr": 0.005, "elapsed_s": 265.2, "loss": {"core": 1.9007, "magical-objects": 1.8698, "gardens": 1.9297, "magical-objects-lore": 3.2812}}
+{"step": 5500, "lr": 0.005, "elapsed_s": 270.2, "loss": {"core": 1.8971, "magical-objects-lore": 2.8984, "gardens": 1.9219}}
+{"step": 5600, "lr": 0.005, "elapsed_s": 275.2, "loss": {"core": 1.8961, "magical-objects": 1.8438, "gardens-lore": 2.8438, "gardens": 1.9375}}
+{"step": 5700, "lr": 0.005, "elapsed_s": 280.2, "loss": {"core": 1.8947, "magical-objects": 1.8418, "gardens": 1.9297}}
+{"step": 5800, "lr": 0.005, "elapsed_s": 285.2, "loss": {"core": 1.887, "gardens": 1.9062, "magical-objects-lore": 2.9609, "magical-objects": 1.8281}}
+{"step": 5900, "lr": 0.005, "elapsed_s": 290.2, "loss": {"core": 1.8854, "magical-objects": 1.8242, "gardens": 1.9297}}
+{"step": 6000, "lr": 0.005, "elapsed_s": 295.2, "loss": {"core": 1.8783, "gardens": 1.8965}}
+{"step": 6100, "lr": 0.005, "elapsed_s": 300.2, "loss": {"core": 1.8788, "magical-objects": 1.8125, "gardens": 1.9062}}
+{"step": 6200, "lr": 0.005, "elapsed_s": 305.1, "loss": {"core": 1.8791, "magical-objects": 1.8242, "gardens": 1.9062, "gardens-lore": 2.6562}}
+{"step": 6300, "lr": 0.005, "elapsed_s": 310.1, "loss": {"core": 1.8761, "magical-objects": 1.8242}}
+{"step": 6400, "lr": 0.005, "elapsed_s": 315.1, "loss": {"core": 1.8747, "magical-objects": 1.7969, "gardens": 1.9141, "gardens-lore": 2.6094}}
+{"step": 6500, "lr": 0.005, "elapsed_s": 320.1, "loss": {"core": 1.8728, "gardens": 1.8984, "gardens-lore": 2.4062, "magical-objects": 1.8203}}
+{"step": 6600, "lr": 0.005, "elapsed_s": 325.1, "loss": {"core": 1.8685, "gardens": 1.8854, "magical-objects": 1.8021}}
+{"step": 6700, "lr": 0.005, "elapsed_s": 330.2, "loss": {"core": 1.8706, "gardens": 1.8867, "magical-objects": 1.8203}}
+{"step": 6800, "lr": 0.005, "elapsed_s": 335.3, "loss": {"core": 1.8626, "gardens": 1.8984, "gardens-lore": 2.5781}}
+{"step": 6900, "lr": 0.005, "elapsed_s": 340.3, "loss": {"core": 1.8617, "gardens": 1.8906, "magical-objects": 1.8086, "gardens-lore": 2.375}}
+{"step": 7000, "lr": 0.005, "elapsed_s": 345.4, "loss": {"core": 1.8571, "magical-objects": 1.8125, "gardens": 1.8594}}
+{"step": 7100, "lr": 0.005, "elapsed_s": 350.3, "loss": {"core": 1.8589, "magical-objects": 1.7891, "gardens-lore": 2.4531}}
+{"step": 7200, "lr": 0.005, "elapsed_s": 355.2, "loss": {"magical-objects": 1.8047, "core": 1.857, "gardens-lore": 2.3125}}
+{"step": 7300, "lr": 0.005, "elapsed_s": 360.1, "loss": {"core": 1.8584, "magical-objects": 1.8073, "gardens": 1.8724}}
+{"step": 7400, "lr": 0.005, "elapsed_s": 364.9, "loss": {"core": 1.8526, "gardens": 1.873, "magical-objects": 1.8008}}
+{"step": 7500, "lr": 0.005, "elapsed_s": 369.8, "loss": {"core": 1.8504, "magical-objects-lore": 3.2031, "magical-objects": 1.7891, "gardens": 1.8867}}
+{"step": 7600, "lr": 0.005, "elapsed_s": 374.6, "loss": {"core": 1.8488, "magical-objects-lore": 2.6953, "gardens": 1.8516, "magical-objects": 1.7839, "gardens-lore": 2.6094}}
+{"step": 7700, "lr": 0.005, "elapsed_s": 379.4, "loss": {"core": 1.8488, "magical-objects": 1.7656, "gardens": 1.8646}}
+{"step": 7800, "lr": 0.005, "elapsed_s": 384.3, "loss": {"core": 1.847, "magical-objects": 1.8047, "gardens": 1.873}}
+{"step": 7900, "lr": 0.005, "elapsed_s": 389.1, "loss": {"core": 1.8399, "gardens-lore": 2.3594, "gardens": 1.8766}}
+{"step": 8000, "lr": 0.005, "elapsed_s": 394.0, "loss": {"core": 1.8446, "gardens": 1.8633, "magical-objects": 1.7812}}
+{"step": 8100, "lr": 0.005, "elapsed_s": 398.8, "loss": {"core": 1.8399, "gardens-lore": 2.2891}}
+{"step": 8200, "lr": 0.005, "elapsed_s": 403.7, "loss": {"core": 1.8393, "gardens": 1.8867, "magical-objects": 1.7656, "gardens-lore": 2.2969}}
+{"step": 8300, "lr": 0.005, "elapsed_s": 408.5, "loss": {"core": 1.8371, "magical-objects": 1.7839, "gardens-lore": 2.1562}}
+{"step": 8400, "lr": 0.005, "elapsed_s": 413.3, "loss": {"core": 1.8394, "gardens": 1.8984, "magical-objects": 1.793, "gardens-lore": 2.125}}
+{"step": 8500, "lr": 0.005, "elapsed_s": 418.2, "loss": {"core": 1.8364, "gardens": 1.8613, "magical-objects": 1.7917}}
+{"step": 8600, "lr": 0.005, "elapsed_s": 423.1, "loss": {"core": 1.8312, "gardens-lore": 2.2969, "gardens": 1.8594}}
+{"step": 8700, "lr": 0.005, "elapsed_s": 427.9, "loss": {"core": 1.8321, "magical-objects": 1.7969, "gardens": 1.8418}}
+{"step": 8800, "lr": 0.005, "elapsed_s": 432.7, "loss": {"core": 1.8292, "magical-objects": 1.7786, "gardens": 1.8359}}
+{"step": 8900, "lr": 0.005, "elapsed_s": 437.6, "loss": {"core": 1.8264, "gardens": 1.849, "magical-objects": 1.763, "gardens-lore": 2.1875}}
+{"step": 9000, "lr": 0.005, "elapsed_s": 442.4, "loss": {"core": 1.8222, "magical-objects": 1.763}}
+{"step": 9100, "lr": 0.005, "elapsed_s": 447.3, "loss": {"core": 1.8274, "magical-objects-lore": 2.8594, "magical-objects": 1.7539, "gardens": 1.8828}}
+{"step": 9200, "lr": 0.005, "elapsed_s": 452.1, "loss": {"core": 1.8285, "magical-objects": 1.7516, "gardens": 1.8359}}
+{"step": 9300, "lr": 0.005, "elapsed_s": 457.0, "loss": {"core": 1.8231, "magical-objects": 1.7578, "gardens-lore": 2.1875, "gardens": 1.8672}}
+{"step": 9400, "lr": 0.005, "elapsed_s": 461.9, "loss": {"core": 1.8231, "gardens": 1.8438, "magical-objects-lore": 2.8438, "magical-objects": 1.7656}}
+{"step": 9500, "lr": 0.005, "elapsed_s": 466.7, "loss": {"core": 1.8248, "gardens": 1.849, "magical-objects": 1.7695}}
+{"step": 9600, "lr": 0.005, "elapsed_s": 471.6, "loss": {"core": 1.8204, "gardens": 1.8477}}
+{"step": 9700, "lr": 0.005, "elapsed_s": 476.4, "loss": {"core": 1.8151, "magical-objects": 1.7656, "gardens": 1.8438}}
+{"step": 9800, "lr": 0.005, "elapsed_s": 481.2, "loss": {"core": 1.817, "gardens": 1.834, "gardens-lore": 2.1875}}
+{"step": 9900, "lr": 0.005, "elapsed_s": 486.1, "loss": {"core": 1.8176, "magical-objects": 1.7812, "gardens": 1.8281}}
+{"step": 10000, "lr": 0.005, "elapsed_s": 491.0, "loss": {"core": 1.8131, "magical-objects": 1.7617, "gardens": 1.8242}}
+{"step": 10100, "lr": 0.005, "elapsed_s": 495.8, "loss": {"magical-objects": 1.775, "core": 1.8154, "gardens": 1.8255, "magical-objects-lore": 2.7344}}
+{"step": 10200, "lr": 0.005, "elapsed_s": 500.7, "loss": {"core": 1.8142, "gardens-lore": 2.2812, "magical-objects": 1.75}}
+{"step": 10300, "lr": 0.005, "elapsed_s": 505.5, "loss": {"core": 1.8119, "gardens": 1.8229, "magical-objects": 1.7578}}
+{"step": 10400, "lr": 0.005, "elapsed_s": 510.3, "loss": {"magical-objects": 1.7578, "core": 1.8133, "gardens": 1.8359, "magical-objects-lore": 2.5469}}
+{"step": 10500, "lr": 0.005, "elapsed_s": 515.1, "loss": {"magical-objects": 1.7474, "core": 1.8114, "gardens": 1.832, "magical-objects-lore": 2.4375}}
+{"step": 10600, "lr": 0.005, "elapsed_s": 520.0, "loss": {"core": 1.8013, "magical-objects": 1.7552, "gardens": 1.8672, "gardens-lore": 2.1406}}
+{"step": 10700, "lr": 0.005, "elapsed_s": 524.8, "loss": {"core": 1.8052, "magical-objects": 1.7604, "gardens": 1.8281}}
+{"step": 10800, "lr": 0.005, "elapsed_s": 529.7, "loss": {"core": 1.802, "gardens": 1.8398, "magical-objects": 1.7656, "magical-objects-lore": 2.5312}}
+{"step": 10900, "lr": 0.005, "elapsed_s": 534.6, "loss": {"core": 1.8014, "gardens": 1.8242}}
+{"step": 11000, "lr": 0.005, "elapsed_s": 539.4, "loss": {"core": 1.8061, "magical-objects-lore": 2.3906, "magical-objects": 1.7526, "gardens": 1.832}}
+{"step": 11100, "lr": 0.005, "elapsed_s": 544.2, "loss": {"core": 1.8019, "gardens": 1.8203, "gardens-lore": 2.2188, "magical-objects": 1.7422}}
+{"step": 11200, "lr": 0.005, "elapsed_s": 549.1, "loss": {"core": 1.8021, "gardens": 1.8203, "magical-objects": 1.7552}}
+{"step": 11300, "lr": 0.005, "elapsed_s": 553.9, "loss": {"core": 1.8024, "magical-objects": 1.7461, "magical-objects-lore": 2.4375}}
+{"step": 11400, "lr": 0.005, "elapsed_s": 558.7, "loss": {"magical-objects": 1.7773, "core": 1.8022, "gardens": 1.8281}}
+{"step": 11500, "lr": 0.005, "elapsed_s": 563.6, "loss": {"gardens": 1.8359, "core": 1.7977}}
+{"step": 11600, "lr": 0.005, "elapsed_s": 568.4, "loss": {"core": 1.7991, "gardens": 1.8164, "magical-objects": 1.7656}}
+{"step": 11700, "lr": 0.005, "elapsed_s": 573.3, "loss": {"core": 1.7971, "magical-objects": 1.7422}}
+{"step": 11800, "lr": 0.005, "elapsed_s": 578.2, "loss": {"core": 1.8002, "gardens-lore": 2.2344, "magical-objects-lore": 2.7031, "gardens": 1.8203}}
+{"step": 11900, "lr": 0.005, "elapsed_s": 583.0, "loss": {"core": 1.7966, "gardens": 1.8125, "magical-objects": 1.7266}}
+{"step": 12000, "lr": 0.005, "elapsed_s": 587.9, "loss": {"core": 1.793, "magical-objects": 1.7324, "gardens": 1.8359}}
+{"step": 12100, "lr": 0.005, "elapsed_s": 592.7, "loss": {"core": 1.7942, "gardens": 1.8177, "magical-objects": 1.7344, "magical-objects-lore": 2.6719}}
+{"step": 12200, "lr": 0.005, "elapsed_s": 597.6, "loss": {"core": 1.7979, "gardens": 1.8047, "magical-objects": 1.75, "magical-objects-lore": 2.4062}}
+{"step": 12300, "lr": 0.005, "elapsed_s": 602.5, "loss": {"core": 1.7935, "magical-objects": 1.7318, "gardens": 1.8047}}
+{"step": 12400, "lr": 0.005, "elapsed_s": 607.4, "loss": {"magical-objects": 1.7344, "core": 1.7903}}
+{"step": 12500, "lr": 0.005, "elapsed_s": 612.3, "loss": {"core": 1.7889, "magical-objects": 1.7109, "magical-objects-lore": 2.4531}}
+{"step": 12600, "lr": 0.005, "elapsed_s": 617.2, "loss": {"core": 1.7938, "gardens": 1.8094, "magical-objects": 1.7461, "magical-objects-lore": 2.3594}}
+{"step": 12700, "lr": 0.005, "elapsed_s": 622.1, "loss": {"core": 1.7897, "gardens": 1.7969, "magical-objects": 1.7214, "magical-objects-lore": 2.25, "gardens-lore": 2.4375}}
+{"step": 12800, "lr": 0.005, "elapsed_s": 627.0, "loss": {"core": 1.788, "gardens": 1.832}}
+{"step": 12900, "lr": 0.005, "elapsed_s": 631.8, "loss": {"core": 1.7894, "magical-objects-lore": 2.3281, "magical-objects": 1.7188}}
+{"step": 13000, "lr": 0.005, "elapsed_s": 636.7, "loss": {"core": 1.7901, "magical-objects": 1.7292, "gardens": 1.7812}}
+{"step": 13100, "lr": 0.005, "elapsed_s": 641.5, "loss": {"core": 1.7881, "magical-objects": 1.7461}}
+{"step": 13200, "lr": 0.005, "elapsed_s": 646.4, "loss": {"core": 1.7875, "magical-objects-lore": 2.2448, "magical-objects": 1.7188}}
+{"step": 13300, "lr": 0.005, "elapsed_s": 651.2, "loss": {"gardens": 1.7969, "core": 1.7893, "magical-objects": 1.7578, "magical-objects-lore": 2.25}}
+{"step": 13400, "lr": 0.005, "elapsed_s": 656.1, "loss": {"core": 1.7845, "gardens": 1.8184, "magical-objects": 1.752, "magical-objects-lore": 2.2031}}
+{"step": 13500, "lr": 0.005, "elapsed_s": 660.9, "loss": {"core": 1.7817, "gardens": 1.8164, "magical-objects": 1.7031}}
+{"step": 13600, "lr": 0.005, "elapsed_s": 665.8, "loss": {"core": 1.7855, "gardens": 1.8177, "magical-objects": 1.7188}}
+{"step": 13700, "lr": 0.005, "elapsed_s": 670.7, "loss": {"core": 1.7853, "gardens": 1.832, "magical-objects": 1.7578}}
+{"step": 13800, "lr": 0.005, "elapsed_s": 675.5, "loss": {"core": 1.7831, "magical-objects": 1.7318, "magical-objects-lore": 2.375, "gardens": 1.8203}}
+{"step": 13900, "lr": 0.005, "elapsed_s": 680.4, "loss": {"core": 1.7795, "magical-objects-lore": 2.1875, "gardens": 1.8242, "gardens-lore": 2.2031, "magical-objects": 1.7344}}
+{"step": 14000, "lr": 0.005, "elapsed_s": 685.2, "loss": {"core": 1.7832, "magical-objects-lore": 2.1562, "magical-objects": 1.7148, "gardens-lore": 2.4844}}
+{"step": 14100, "lr": 0.005, "elapsed_s": 690.1, "loss": {"core": 1.7817, "magical-objects-lore": 2.1562, "gardens": 1.7943, "magical-objects": 1.7328}}
+{"step": 14200, "lr": 0.005, "elapsed_s": 695.0, "loss": {"core": 1.7792, "magical-objects": 1.7109, "magical-objects-lore": 2.1562, "gardens": 1.7891}}
+{"step": 14300, "lr": 0.005, "elapsed_s": 699.8, "loss": {"core": 1.7799, "gardens": 1.8229, "gardens-lore": 2.2188, "magical-objects": 1.7234, "magical-objects-lore": 2.0625}}
+{"step": 14400, "lr": 0.005, "elapsed_s": 704.7, "loss": {"core": 1.7772, "gardens-lore": 2.2344, "magical-objects-lore": 2.0, "gardens": 1.8125}}
+{"step": 14500, "lr": 0.005, "elapsed_s": 709.6, "loss": {"core": 1.7825, "magical-objects": 1.7578, "gardens": 1.7891}}
+{"step": 14600, "lr": 0.005, "elapsed_s": 714.5, "loss": {"core": 1.7799, "gardens": 1.8008, "magical-objects-lore": 2.2031}}
+{"step": 14700, "lr": 0.005, "elapsed_s": 719.4, "loss": {"core": 1.7727, "magical-objects": 1.6914, "gardens": 1.7891}}
+{"step": 14800, "lr": 0.005, "elapsed_s": 724.2, "loss": {"core": 1.7776, "gardens": 1.7917, "magical-objects": 1.7109, "magical-objects-lore": 2.0469}}
+{"step": 14900, "lr": 0.004833232595512432, "elapsed_s": 729.1, "loss": {"core": 1.7775, "gardens-lore": 2.1562, "gardens": 1.7865, "magical-objects": 1.7188}}
+{"step": 15000, "lr": 0.004530019132807762, "elapsed_s": 734.0, "loss": {"core": 1.7694, "gardens": 1.7656, "gardens-lore": 2.0156}}
+{"step": 15100, "lr": 0.004226805670103093, "elapsed_s": 738.9, "loss": {"core": 1.7611, "gardens": 1.7656, "magical-objects": 1.7148}}
+{"step": 15200, "lr": 0.003923592207398423, "elapsed_s": 743.8, "loss": {"core": 1.7536, "gardens": 1.7969, "magical-objects": 1.7227, "gardens-lore": 2.0156}}
+{"step": 15300, "lr": 0.003620378744693754, "elapsed_s": 748.7, "loss": {"core": 1.7478, "magical-objects": 1.7083, "gardens": 1.7852}}
+{"step": 15400, "lr": 0.003317165281989084, "elapsed_s": 753.6, "loss": {"core": 1.7392, "magical-objects": 1.6641, "gardens": 1.7891}}
+{"step": 15500, "lr": 0.003013951819284415, "elapsed_s": 758.5, "loss": {"core": 1.7253, "magical-objects": 1.6953, "gardens": 1.7578, "magical-objects-lore": 2.1406}}
+{"step": 15600, "lr": 0.002710738356579745, "elapsed_s": 763.4, "loss": {"core": 1.723, "gardens": 1.7578, "magical-objects": 1.6523}}
+{"step": 15700, "lr": 0.002407524893875076, "elapsed_s": 768.3, "loss": {"core": 1.7091, "gardens": 1.7031, "magical-objects": 1.6836, "gardens-lore": 1.9609}}
+{"step": 15800, "lr": 0.0021043114311704064, "elapsed_s": 773.2, "loss": {"core": 1.7008, "magical-objects": 1.6406}}
+{"step": 15900, "lr": 0.0018010979684657364, "elapsed_s": 778.0, "loss": {"core": 1.6927, "gardens": 1.6641}}
+{"step": 16000, "lr": 0.0014978845057610668, "elapsed_s": 782.9, "loss": {"core": 1.6885, "gardens": 1.7031, "magical-objects": 1.6328}}
+{"step": 16100, "lr": 0.0011946710430563979, "elapsed_s": 787.8, "loss": {"core": 1.6767, "gardens": 1.7148, "magical-objects": 1.6133}}
+{"step": 16200, "lr": 0.0008914575803517283, "elapsed_s": 792.6, "loss": {"core": 1.6759, "gardens-lore": 1.9375, "gardens": 1.6875, "magical-objects": 1.6146}}
+{"step": 16300, "lr": 0.0005882441176470588, "elapsed_s": 797.5, "loss": {"core": 1.6697, "gardens-lore": 1.8516, "magical-objects": 1.6328, "gardens": 1.7031}}
+{"step": 16400, "lr": 0.00028503065494238925, "elapsed_s": 802.4, "loss": {"core": 1.6712, "magical-objects": 1.6094, "magical-objects-lore": 1.9375}}
+{"step": 16494, "lr": 1e-08, "elapsed_s": 807.0, "loss": {"core": 1.6672, "gardens-lore": 1.9609, "magical-objects": 1.6016, "gardens": 1.6875}}
