@@ -124,7 +124,11 @@ class PosetExpert(nn.Module):
         if self.mean_ablated:
             def mean_of(p: str, h: torch.Tensor) -> torch.Tensor:
                 if p in self.mean_values:
-                    return self.mean_values[p].to(h.dtype).view(1, 1, -1).expand_as(h)
+                    v = self.mean_values[p].to(h.dtype)
+                    if v.dim() == 3:  # full (B, T, d) replacement, e.g. resampled activations
+                        assert v.shape == h.shape, (v.shape, h.shape)
+                        return v
+                    return v.view(1, 1, -1).expand_as(h)
                 return h.mean(dim=(0, 1), keepdim=True).expand_as(h)
             parent_h = {p: (mean_of(p, h) if (h is not None and p in self.mean_ablated) else h)
                         for p, h in parent_h.items()}
@@ -185,6 +189,8 @@ class PosetMoE(nn.Module):
         self.mean_sources: set[str] = set()  # parents some child mean-ablates
         self.record = False                   # accumulate mean hidden per module
         self.recorded: dict[str, list] = {}   # label -> [sum (d,), count]
+        self.capture = False                  # keep each module's full hidden (last forward)
+        self.captured: dict[str, torch.Tensor] = {}
 
     def set_channel_ablation(self, edges: set[tuple[str, str]],
                              means: dict[str, torch.Tensor] | None = None) -> None:
@@ -203,6 +209,8 @@ class PosetMoE(nn.Module):
         self.mean_sources = {parent for _, parent in edges}
 
     def _record(self, label: str, h: torch.Tensor) -> None:
+        if self.capture:
+            self.captured[label] = h.detach()
         if self.record:
             s = h.detach().float().sum(dim=(0, 1))
             n = h.shape[0] * h.shape[1]
@@ -310,6 +318,22 @@ class PosetMoETransformer(MoETransformer):
         ``means`` is one {parent: (d_p,)} dict per layer, e.g. from recorded_means()."""
         for i, block in enumerate(self.blocks):
             block.moe.set_channel_ablation(edges, None if means is None else means[i])
+
+    def start_capture(self) -> None:
+        """Keep each module's full hidden activations from the next forward."""
+        for block in self.blocks:
+            block.moe.capture, block.moe.captured = True, {}
+
+    def captured_hidden(self) -> list[dict[str, torch.Tensor]]:
+        """Stop capturing; return one {label: hidden (B, T, d)} dict per layer.
+        Pass (e.g. batch-rolled) to set_channel_ablation as ``means`` to
+        resample-ablate a channel."""
+        out = []
+        for block in self.blocks:
+            block.moe.capture = False
+            out.append(block.moe.captured)
+            block.moe.captured = {}
+        return out
 
     def start_recording(self) -> None:
         """Accumulate each module's mean hidden activation over later forwards."""

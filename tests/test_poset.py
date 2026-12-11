@@ -113,3 +113,27 @@ def test_c_width_is_configurable():
     big = make("gate", c_width=0.5)
     c = LABELS.index("C")
     assert small.blocks[0].moe.experts[c].hidden_dim < big.blocks[0].moe.experts[c].hidden_dim
+
+
+@pytest.mark.parametrize("combine", ["sum", "gate"])
+def test_resample_from_same_input_is_identity(combine):
+    """Feeding C the parent's activations captured on the same input changes nothing;
+    from a different input it does."""
+    m = make(combine).eval()
+    full = mask(*LABELS)
+    other = torch.randint(2, 4096, TOK.shape)
+    with torch.no_grad():
+        normal, _ = m(TOK, None, full, mask())
+        m.start_capture()
+        m(TOK, None, full, mask())
+        same = m.captured_hidden()
+        m.start_capture()
+        m(other, None, full, mask())
+        diff = m.captured_hidden()
+        m.set_channel_ablation({("C", "A")}, [{"A": h["A"]} for h in same])
+        resampled_same, _ = m(TOK, None, full, mask())
+        m.set_channel_ablation({("C", "A")}, [{"A": h["A"]} for h in diff])
+        resampled_diff, _ = m(TOK, None, full, mask())
+        m.set_channel_ablation(set())
+    assert torch.allclose(normal, resampled_same, atol=1e-5)
+    assert not torch.allclose(normal, resampled_diff, atol=1e-3)
